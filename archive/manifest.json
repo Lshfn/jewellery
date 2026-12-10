@@ -1,0 +1,2153 @@
+{
+  "root": "https://readymag.website/u278345207/5364061/",
+  "capturedAt": "2026-12-10T20:02:22.997Z",
+  "pages": [
+    {
+      "url": "https://readymag.website/u278345207/5364061/",
+      "name": "page-01",
+      "title": "Project",
+      "status": "captured"
+    },
+    {
+      "url": "https://readymag.website/u278345207/5364061/2/",
+      "name": "page-02",
+      "title": "Project",
+      "status": "captured"
+    },
+    {
+      "url": "https://readymag.website/u278345207/5364061/5/",
+      "name": "page-03",
+      "title": "Project",
+      "status": "captured"
+    },
+    {
+      "url": "https://readymag.website/u278345207/5364061/3/",
+      "name": "page-04",
+      "title": "Project",
+      "status": "captured"
+    },
+    {
+      "url": "https://readymag.website/u278345207/5364061/4/",
+      "name": "page-05",
+      "title": "Project",
+      "status": "captured"
+    }
+  ],
+  "assets": {
+    "https://readymag.website/u278345207/5364061/": {
+      "file": "assets/39491fafc13980788472db174fb5bc646add866d4115024fe0d5ab1f2b341211",
+      "type": "text/html; charset=utf-8",
+      "bytes": 88511
+    },
+    "https://readymag.website/api/fonts/webtype/css": {
+      "file": "assets/0efc17e4db50ff2cd794d61aae39124adb6f8880006bdd026cb6ba1fcb3ffe4b",
+      "type": "text/css; charset=utf-8",
+      "bytes": 13217
+    },
+    "https://readymag.website/api/fonts/typetoday/css": {
+      "file": "assets/1a50bfefdc2f10364d27ecb716cbfc58e64645b4c7fba1f18f811162e8bd0232",
+      "type": "text/css; charset=utf-8",
+      "bytes": 20587
+    },
+    "https://fonts.googleapis.com/css?family=Montserrat%20Alternates:400%7CLilita%20One:400&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic": {
+      "file": "assets/ef134b77e4f112c63146561f397ac7efe323309340240528ff5bd9410f7cff74",
+      "type": "text/css; charset=utf-8",
+      "bytes": 2768
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-VB2RKHQD.js": {
+      "file": "assets/1c649c5082b20b8a659f51f910d2714b0b579037c18d6c8944f2bd86cdeccb15.js",
+      "type": "text/javascript",
+      "bytes": 1313
+    },
+    "https://www.youtube.com/iframe_api": {
+      "file": "assets/0375dbc40ebdf6145f40137db16108edeeb9e49ea4d7e01c067422a1de1eabba",
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 993
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-B7GSY5F4.js": {
+      "file": "assets/1497d3be1a3921e64b070403a39c5ece623a251935aff5ecb6f05d8ce2f7a9b4.js",
+      "type": "text/javascript",
+      "bytes": 929
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-3PIUBKRI.js": {
+      "file": "assets/ff048c008b1522dc9b01f08c5c95ee5018b478130df01afddd7d76205e376b8c.js",
+      "type": "text/javascript",
+      "bytes": 1605
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-5T22JJLI.js": {
+      "file": "assets/065664241a3f910c5dd6c71e23b3377fd9bb4cd826638d0ae0bd71b10717271d.js",
+      "type": "text/javascript",
+      "bytes": 837
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-W3CBJP5H.js": {
+      "file": "assets/8e016c15473493a2c52af99736c98359453872b0d5d5ff0dbcbea8271c5ba3fc.js",
+      "type": "text/javascript",
+      "bytes": 1624
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-FSRIPOVA.js": {
+      "file": "assets/32a5747abbe915881ed3d5c5f1f07757b6fc4756271538a98cc36e38abed2f99.js",
+      "type": "text/javascript",
+      "bytes": 63351
+    },
+    "https://www.youtube.com/s/player/b6fad11a/www-widgetapi.vflset/www-widgetapi.js": {
+      "file": "assets/ad1714e02376aa1c14749cbe9a6bf9a2cdb995fd7d976f25554e65c64bf7b927.js",
+      "type": "text/javascript",
+      "bytes": 27034
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-NRNHMGHQ.js": {
+      "file": "assets/e3dd305cd6229c0d97787b5a7725121705f79879378b03c31a3c21e4b2ac0020.js",
+      "type": "text/javascript",
+      "bytes": 159901
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/viewer.css": {
+      "file": "assets/e22b88e127e6d408ea045d649b2cb6bda1da1e6b6cb0741a5e08d0225487abbf.css",
+      "type": "text/css",
+      "bytes": 183976
+    },
+    "https://consent.cookiebot.com/uc.js": {
+      "file": "assets/a3ff2716d35a70240de08992b32715b753a7ac75bc09380b9f28d3b8faa9620c.js",
+      "type": "application/javascript",
+      "bytes": 124995
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-DVSKWIZG.js": {
+      "file": "assets/676cc01e04297519470ea0af40a01e022ed809fd7c9d6fbf4f8bdec630908ec2.js",
+      "type": "text/javascript",
+      "bytes": 17624
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-VAUH2Y7S.js": {
+      "file": "assets/e946f5a4b16a5a1467c34c6a7821e68339fdcdbd80a49dd3dc74717a8af80d2d.js",
+      "type": "text/javascript",
+      "bytes": 88112
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-RM5VYIRK.js": {
+      "file": "assets/7bde141ef7c1c86493df1c7df784efd87790b84a47662c9dd9e67591509c008f.js",
+      "type": "text/javascript",
+      "bytes": 9314
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-I5KVPRL3.js": {
+      "file": "assets/795394527b4825903b1aa924866adc9d4f3b285a57c2b7b8b859330c4e4b82f5.js",
+      "type": "text/javascript",
+      "bytes": 1223
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-547WDTL4.js": {
+      "file": "assets/cd30aa1eb5078c6af675c0258e84e72a58cb7ad524ca3d22ac2d42ef62bfa745.js",
+      "type": "text/javascript",
+      "bytes": 7711
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-IAAZBUDA.js": {
+      "file": "assets/fb9376751bfce786c7de0d2f30b03ead11125d5390bbd39973e63d1b22f4226d.js",
+      "type": "text/javascript",
+      "bytes": 259
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-P4LBDXF6.js": {
+      "file": "assets/458275ad4df7c8b73c62375b59a2fbae8b257a8f2b13661d7cf552b1b2539db9.js",
+      "type": "text/javascript",
+      "bytes": 24311
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-MDTHY4JI.js": {
+      "file": "assets/4f1d9515543cd98a5e02c6f001e229361cc801c02a5304da5ca80674ad8ae212.js",
+      "type": "text/javascript",
+      "bytes": 7065
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-UBTONCXB.js": {
+      "file": "assets/f003b54d7aec50f3959debaf6c7e2dc4d57809749634cebb146de2d9d12fa1a6.js",
+      "type": "text/javascript",
+      "bytes": 1486
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-MMHIOJDB.js": {
+      "file": "assets/101144a983a63f1177b029f22c74e0ced8e894b396d1f77dcccaacd92d35fe5c.js",
+      "type": "text/javascript",
+      "bytes": 4063
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-65KMIVAV.js": {
+      "file": "assets/52669b57f6b769d8be1ff6a6427a0df1e63e266d62262c7b51b38cee706dc41e.js",
+      "type": "text/javascript",
+      "bytes": 9501
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-SITPCDPV.js": {
+      "file": "assets/d926a7f43be829ba8feb6ed121c6d198100bdb9ac2c2c2d9b710aad68361e807.js",
+      "type": "text/javascript",
+      "bytes": 563
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-BZW4OTKX.js": {
+      "file": "assets/6b09d3fc8b4174eecedb9de2d290ca942c54b76a437169aa8bac6fbacf10810a.js",
+      "type": "text/javascript",
+      "bytes": 939
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-YBA7WVBW.js": {
+      "file": "assets/beaf21963635f8812d92693beda955486f8220c5e95a9fe87ede3329c63981dc.js",
+      "type": "text/javascript",
+      "bytes": 1241
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-UQOPGPSS.js": {
+      "file": "assets/026b92779b6072b133876eddbe3f7c89e9567f6be4bc6d384b8ba7c8fcd54179.js",
+      "type": "text/javascript",
+      "bytes": 30934
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-XI7RDBA2.js": {
+      "file": "assets/b69c2d6671286004508160f57da3884554fa110bf999b790e6a51f1cba5aa669.js",
+      "type": "text/javascript",
+      "bytes": 1550
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-2RNOQXVU.js": {
+      "file": "assets/d85f739f1165027c1c28471fe5409d91db59c665674f61e681c2449fcb215c7d.js",
+      "type": "text/javascript",
+      "bytes": 30816
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-2CVPOTND.js": {
+      "file": "assets/ccafe5f989b1ff14dc8a1299217b436dc7dd07396f50a25f55b3e7f531f8067c.js",
+      "type": "text/javascript",
+      "bytes": 20586
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-MAFOR3VR.js": {
+      "file": "assets/d42644a941bd94b9b96c5873f45cd351d9baeb50ce838e2f35d62036063d2a26.js",
+      "type": "text/javascript",
+      "bytes": 7582
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-QQJZHF4W.js": {
+      "file": "assets/b5b17f1bb68241258ecfbe81e697604a04d2b13395acdb516d7fe887421e356d.js",
+      "type": "text/javascript",
+      "bytes": 25215
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-TRSKZAXV.js": {
+      "file": "assets/17481842f820c3c516bf06de5887438a8021d2676fa17f9be772c93dcdcc3c57.js",
+      "type": "text/javascript",
+      "bytes": 6564
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-NAL4OTYX.js": {
+      "file": "assets/38b7c6d756fe081eb39ac73e80ab762721d47dfe0d296a799b53169d9087fc04.js",
+      "type": "text/javascript",
+      "bytes": 300
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-VH4UYNDJ.js": {
+      "file": "assets/8e018ab0ccd6b33894d6d07702a41163f2f9aeedd3e721cd5dff658b2946c47d.js",
+      "type": "text/javascript",
+      "bytes": 47631
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-HAW3XNND.js": {
+      "file": "assets/60339c607ef796d1f426f0098adb90cee76272c9a6ff911df97168c1a6a69f2c.js",
+      "type": "text/javascript",
+      "bytes": 927
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-ZATYGHCR.js": {
+      "file": "assets/9d31eafb93f17830a22afe74871c17db2fa4c118ed0eb5a147dc04d3ba5067e1.js",
+      "type": "text/javascript",
+      "bytes": 1037
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-E2TZTIBV.js": {
+      "file": "assets/6e76acadad56a797bc089d7283a406ccf9230aaed409cf38b783139a89ae87cd.js",
+      "type": "text/javascript",
+      "bytes": 1981
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-6YCE3BVY.js": {
+      "file": "assets/99301bf2e3113bbb6db2dc4ef7d76629b38fd1064d311b977ac109bacce00e64.js",
+      "type": "text/javascript",
+      "bytes": 1172
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-63NBUEON.js": {
+      "file": "assets/79e36c17461dcd938a3e9b225c7f72fe036919e1a6551988e5d24f14b697ae6b.js",
+      "type": "text/javascript",
+      "bytes": 32109
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-KBVMHOFN.js": {
+      "file": "assets/47e58a2185954094973bed3c5d5523421db9dca5f816785313b1392fabc6dc9f.js",
+      "type": "text/javascript",
+      "bytes": 256
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-35BYFHXC.js": {
+      "file": "assets/762165b155ee16abfa1f70131cbd4b460c43257624e88b2e6aa7451a4eb6d680.js",
+      "type": "text/javascript",
+      "bytes": 3009
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-DAPGWPB2.js": {
+      "file": "assets/4e53c121c8881600f1d7f1892ce98269f93977738f2519fe981156c004d3d0d2.js",
+      "type": "text/javascript",
+      "bytes": 423
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-J3OEOLBK.js": {
+      "file": "assets/c5cdea888835f9ca57f748552fe3723cb90083181bf13de359573a3c29685805.js",
+      "type": "text/javascript",
+      "bytes": 3797
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-WP2L7ZQB.js": {
+      "file": "assets/d6eb82967da8431c0b92e0871e29cf72c382375dfd18c73395a2d0f0926bdb69.js",
+      "type": "text/javascript",
+      "bytes": 1354
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-JCCOXCJQ.js": {
+      "file": "assets/88dd918105b624906e6341bf3936799224d173377fb9f806aea921ad4a31073f.js",
+      "type": "text/javascript",
+      "bytes": 137294
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-WFOSXX2Y.js": {
+      "file": "assets/3838fc7136e2ecfda507af45e8dedf9517774e5000d89ad3403bdad034dc6715.js",
+      "type": "text/javascript",
+      "bytes": 98988
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-Y3SVDM7O.js": {
+      "file": "assets/4de050bd4e2325eaeae3e68f1131ee005141389b9beaaa53aa9777ff4ec0e028.js",
+      "type": "text/javascript",
+      "bytes": 279547
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-I6IGEPL2.js": {
+      "file": "assets/edc574fe9671e7e96e034c1fe6af663786daeb48abfbf7127b50c380e88cee36.js",
+      "type": "text/javascript",
+      "bytes": 4974
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-UDVSSTER.js": {
+      "file": "assets/fc6d78cadd7ad4acc066b73c53b2222edcfe6b52f73ce8bf2931eb761b35814a.js",
+      "type": "text/javascript",
+      "bytes": 6010
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-C2247NUX.js": {
+      "file": "assets/ca2653eba25fa025b6786e2a32342ee6eb5d536de933917b4a6e6e9d4f7d1309.js",
+      "type": "text/javascript",
+      "bytes": 35214
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-2S7VVJUS.js": {
+      "file": "assets/b4ca4fdd59618da56e3c56c26e33316fa83c03eedae38c7b3941e043a5392266.js",
+      "type": "text/javascript",
+      "bytes": 20075
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-YY4ZTXXB.js": {
+      "file": "assets/925c09bec434168914b646691078e54f8e094ecf6f203e293c55aeb623b3baf5.js",
+      "type": "text/javascript",
+      "bytes": 26888
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-6EYJQGZG.js": {
+      "file": "assets/ea2378920708fa7993a49163eef106056a1a303126058e07504d26bc509f1637.js",
+      "type": "text/javascript",
+      "bytes": 900
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-VCD67G75.js": {
+      "file": "assets/b3397f0f000bd2b0788100e0854afef0e84e44fa9920521feb5c1c9d37f38ef5.js",
+      "type": "text/javascript",
+      "bytes": 23225
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-R6N4RKIZ.js": {
+      "file": "assets/ddbe5e1da48dac16a49bd8eff53aabd3a4b8a01be2c648658a44ca41d8305fdd.js",
+      "type": "text/javascript",
+      "bytes": 264
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-QIMZEUQE.js": {
+      "file": "assets/6ba18f0d23bf2cec6f8f9f9bfe4c149f915ab51dd1bccd2e882117bc3b7f654c.js",
+      "type": "text/javascript",
+      "bytes": 162
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-QGSRREPK.js": {
+      "file": "assets/cb52981be73faaeac649648b6f2f3929c879310ef4dd2bced012457c5d740a19.js",
+      "type": "text/javascript",
+      "bytes": 23465
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-Z7NNERDP.js": {
+      "file": "assets/8bcecba95292852edc8f4cc9a8394783f148a096b4092615d583ec16051b3d1f.js",
+      "type": "text/javascript",
+      "bytes": 4414
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-5FR6QAVI.js": {
+      "file": "assets/d08487dfb6fc482dc693b4e3f44da26f5b5be122aa3b0a233e6ee78f8c54b8a6.js",
+      "type": "text/javascript",
+      "bytes": 151
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-HDHTN2WW.js": {
+      "file": "assets/307acda5f2e62ca0036443acbc78d16555ca7eeadbf40ab7864d488120983310.js",
+      "type": "text/javascript",
+      "bytes": 965
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-C44AM5FS.js": {
+      "file": "assets/4577335dd4a6206eca5d9acc82df48612b1463ca2c20a539b254b8bf9e770bf0.js",
+      "type": "text/javascript",
+      "bytes": 282
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-TXTH5QMP.js": {
+      "file": "assets/0135a9a773fc824326b7a7ddc278e4b4141a6a9bc425a9ed9e8290252d363fb5.js",
+      "type": "text/javascript",
+      "bytes": 5283
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-3RCEHGVN.js": {
+      "file": "assets/46f2c26043765b58d42a98887ac7cba793b983d62f66c2c59dd2fc0b4935b4d0.js",
+      "type": "text/javascript",
+      "bytes": 127
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-I7QGNX6P.js": {
+      "file": "assets/9181e93159702782f2cf18ee17d4235d6360078e1f48f4783fa236ac8c86929b.js",
+      "type": "text/javascript",
+      "bytes": 2377
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-OOIE2QZX.js": {
+      "file": "assets/90def3bedfcead519315820659503dd7506b8f033b89534c477d56b9559d7480.js",
+      "type": "text/javascript",
+      "bytes": 966
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-2A6EQPU7.js": {
+      "file": "assets/4825a9755d81ce18171312abbd85a0699236ae9d32c21c96a470600a75efff21.js",
+      "type": "text/javascript",
+      "bytes": 159
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-4PZIXO2E.js": {
+      "file": "assets/54d59f04f1972f8fba83e336edee6197aeb02901c214d8ca016a407e8d3e12d0.js",
+      "type": "text/javascript",
+      "bytes": 3216
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-5TCVYKOV.js": {
+      "file": "assets/b6e5e061972baf6b502a27a9631a19ebc67ba399f39f15237e66463735f11276.js",
+      "type": "text/javascript",
+      "bytes": 13005
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-E2XJX7K6.js": {
+      "file": "assets/20bf4ef42815daba3024186be64d0564952fc35ec961e49728dbd3eb3889f45f.js",
+      "type": "text/javascript",
+      "bytes": 5513
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-IHYF23A3.js": {
+      "file": "assets/09177e7e74323288bd5bf5714068c459b34d6487c5e237e137826c830b6f0be5.js",
+      "type": "text/javascript",
+      "bytes": 3998
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-KOAW5V2W.js": {
+      "file": "assets/64c41bc0c345cd9308751e076fd69a617c2e9a03a5e8fb33f7d9da4eb95228c0.js",
+      "type": "text/javascript",
+      "bytes": 153153
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-5TGO5QFT.js": {
+      "file": "assets/ce435d991a3c402f909ccd6db5c78932da39242d76bebe688b2e9990b056adf9.js",
+      "type": "text/javascript",
+      "bytes": 66542
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-UNKVZ3GX.js": {
+      "file": "assets/508d34f89ed05539403c75dc9db548df7cb9490ad941fe96a7edc392ca48abee.js",
+      "type": "text/javascript",
+      "bytes": 41765
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-EGKJSNOM.js": {
+      "file": "assets/543a3d62a591e1ba146d7a4959e1c6386948eab6af787ba307d7d75e7277b973.js",
+      "type": "text/javascript",
+      "bytes": 32215
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-HK46P66K.js": {
+      "file": "assets/1034bdbbe960f09d4e9db7f565b1aa6d0d689b4893575798c7b150c7470a2e62.js",
+      "type": "text/javascript",
+      "bytes": 20915
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-JCAVFQTP.js": {
+      "file": "assets/a12c88735b340eb4b5cee916cb9eaeb76151bdf3ce2c19f0b3bef96f35e27ffb.js",
+      "type": "text/javascript",
+      "bytes": 1291
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-PJFSJ3QT.js": {
+      "file": "assets/0758772f98438f7e1f0beab1b4e7ba61c5ad612c3c3cf4bf66d509cbed3e2836.js",
+      "type": "text/javascript",
+      "bytes": 268
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-NIDZFJZK.js": {
+      "file": "assets/b28dc2493239c4ff3d07c51748636e9c48cde418c1ecd9d80ca5c98dae28c61f.js",
+      "type": "text/javascript",
+      "bytes": 488
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-IQ6EPXGM.js": {
+      "file": "assets/4f9842998bbeadcae433325c927e2907af22dfb6e9dbbe92690483b6b1c5a2cd.js",
+      "type": "text/javascript",
+      "bytes": 369
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-PETOLK44.js": {
+      "file": "assets/42fea5f4b2c211688ca1f1521f8408c0c2c102410bf7d6d3f0ee056c61ea5c5b.js",
+      "type": "text/javascript",
+      "bytes": 2181
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-XCKOGQYG.js": {
+      "file": "assets/ff2d1c1e31ac23828b948a1100fed9e10a5d50b8947002350243989bddee3fce.js",
+      "type": "text/javascript",
+      "bytes": 1398
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-WABUZBX3.js": {
+      "file": "assets/af8379fc79a7cb5ceed0c6dc691af904742f20f5374524a0eeff5de5b3b3a07b.js",
+      "type": "text/javascript",
+      "bytes": 191
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-FR27WPRJ.js": {
+      "file": "assets/d2d08b5a359f59f41a35d638cd934cd090ac44e5b996221698270f6c7a1d6919.js",
+      "type": "text/javascript",
+      "bytes": 476
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-3LH5OI36.js": {
+      "file": "assets/2b84d41810c4293459da9d9abe16531052ecdd2908949d60f45f6aaf3c012f56.js",
+      "type": "text/javascript",
+      "bytes": 2126
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-GT3FAV4E.js": {
+      "file": "assets/900ceb584a008944f1a7cee4c585256bc81f2bf247ef60b780f09001686aa669.js",
+      "type": "text/javascript",
+      "bytes": 678
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-S6GXQ5WB.js": {
+      "file": "assets/ca9b7fa669b53ab2e6236313c3d0a6db85c0c97c26f5775561b518d4e0cd30c4.js",
+      "type": "text/javascript",
+      "bytes": 9436
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-OHBTEJVC.js": {
+      "file": "assets/e332c230eaec3409745bfb2b135228b9dcc63c05ac23f1ce4e345332b10ee5d8.js",
+      "type": "text/javascript",
+      "bytes": 1856
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-5BHJB6DK.js": {
+      "file": "assets/92135ca4363356d52410c4c0a8f25beaff4fe979d24ce430fe8ae9d36acd6e03.js",
+      "type": "text/javascript",
+      "bytes": 901
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-NFU6VCGB.js": {
+      "file": "assets/bb751129c13683fb2b542e2cb66aa17e62afef811e96423bbcfb946a21a4b891.js",
+      "type": "text/javascript",
+      "bytes": 48482
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-CNXFYSNK.js": {
+      "file": "assets/7798c37835d8efdc7e70096d37c8f5e6f8c4d50de18e58021fb713d3bd5b0689.js",
+      "type": "text/javascript",
+      "bytes": 497109
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-ELEO54KT.js": {
+      "file": "assets/52e26e97415b1b7d8f1a16c36352832e90cef75d856456ce4fdca25f42eb04d3.js",
+      "type": "text/javascript",
+      "bytes": 36584
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-WJK2272U.js": {
+      "file": "assets/e8924ff03c794adb1b44b524540ef2581d863e7330ce9895aa706984341c2113.js",
+      "type": "text/javascript",
+      "bytes": 639
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-AXG3KVUD.js": {
+      "file": "assets/2373a03cf0e6028bad2e9779f83e5b91c4adb204b8373f790b9a052ab2b5570c.js",
+      "type": "text/javascript",
+      "bytes": 131496
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-CH7SVYRS.js": {
+      "file": "assets/776096b4416811a1f9aa3fdb09e69d3b6a9f5b4400ac0ae9610c07af5d201a59.js",
+      "type": "text/javascript",
+      "bytes": 60269
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-A3DG6KCA.js": {
+      "file": "assets/6a4251036a6974bb7d00a48cd7448cce0c9c5728fb092f0d584dc7161ad136fa.js",
+      "type": "text/javascript",
+      "bytes": 4834
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-RUMFAXTD.js": {
+      "file": "assets/d0c47e280f521424a684f424aad6e123b16ad4383c405c423249e2df751b9cd9.js",
+      "type": "text/javascript",
+      "bytes": 10895
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-6ZHGYQFZ.js": {
+      "file": "assets/fc384ea2917eaf48cf3a18ce8cf2ff88a8f0624d7d3b74a7cab19df18d1c9fb1.js",
+      "type": "text/javascript",
+      "bytes": 811
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-2WCUVLQE.js": {
+      "file": "assets/99ec02f74c7ec3afc82ee24cb88ce709ae6acd1c6a7de0db5d9ac1fa63d576d2.js",
+      "type": "text/javascript",
+      "bytes": 1374
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-PF5MUC5U.js": {
+      "file": "assets/9cb9019d759274b2e48cea50c546c9727b892e73be1632e36d43f79752834360.js",
+      "type": "text/javascript",
+      "bytes": 2148
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-VGU232TC.js": {
+      "file": "assets/74fb34fc2d4c339aef26a5391cbd99bb3ab11b0c6a68e6d74f09e873a9e6e3ec.js",
+      "type": "text/javascript",
+      "bytes": 60668
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-JGV73BSX.js": {
+      "file": "assets/f2d5a00ce15cfba1c9309220a690b9da42eb1ed404aa42d67b561f255f75499a.js",
+      "type": "text/javascript",
+      "bytes": 269977
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-6KLBNTUJ.js": {
+      "file": "assets/4a1a8c240f6e8b08c8fee83bda926de094e4e75e1f1d3e6b9ee1953e5231e4c2.js",
+      "type": "text/javascript",
+      "bytes": 193027
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-NCGRZU5V.js": {
+      "file": "assets/67abda07bf110cc6cf0a4564e52fe04a120734cd1f3b81b8a7d4644bcd9ad36e.js",
+      "type": "text/javascript",
+      "bytes": 267188
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-5WGMOMLU.js": {
+      "file": "assets/330e7c5046de477d0b3fff9a9da57dee7b861bade01397c8fc5ffb1716db73fa.js",
+      "type": "text/javascript",
+      "bytes": 203669
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-F2YGS6ER.js": {
+      "file": "assets/e64a91d196d03b5983b525664ef96af7234e1dc874299348220333af894f6674.js",
+      "type": "text/javascript",
+      "bytes": 2251
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-J275BG6G.js": {
+      "file": "assets/bf2f6b04ae4fb276fa11f4f885eead1170c05204a63556fec1f57bc2e658f05d.js",
+      "type": "text/javascript",
+      "bytes": 168801
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-YCAQAXJ7.js": {
+      "file": "assets/f976148371a3c98c0ac75d1afef854e1dce89ee70d09f94cc0eefcd5712ecc27.js",
+      "type": "text/javascript",
+      "bytes": 4927
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-DSRIEBR6.js": {
+      "file": "assets/035937d9135c013c82721556db8c345a7f363b99ac9939899b6a32d21d86cb01.js",
+      "type": "text/javascript",
+      "bytes": 15414
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-C25DU2QG.js": {
+      "file": "assets/bd561018a17aae8b5aebc5ebe7cfb606eac74207f5ffb2228a68bc495c3e6215.js",
+      "type": "text/javascript",
+      "bytes": 3667
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-7CE6STAE.js": {
+      "file": "assets/1093949bf3ac085f0122d9ea0349c8e86c7681b7b442de446f7ec1226e109055.js",
+      "type": "text/javascript",
+      "bytes": 8170
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-IWXCSEGY.js": {
+      "file": "assets/aa571f8d2bda09225c79602ff2c449cd9c9bda8040be90f88fee7919ada014ee.js",
+      "type": "text/javascript",
+      "bytes": 243583
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-VMJT7OY6.js": {
+      "file": "assets/e48432595c685996f0f2ee63c093504932c3452796c0e1504c6ca012baa57286.js",
+      "type": "text/javascript",
+      "bytes": 7643
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-JNOV462M.js": {
+      "file": "assets/252efbf9b97eb4d366b7b09ca19368f0927ef1efbf4e48e46e4b192b35cfa37b.js",
+      "type": "text/javascript",
+      "bytes": 188
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-L2Y6RRIN.js": {
+      "file": "assets/1976383dd8b7ea80f37eabd20cbd1f0df2cf05c0e78f7e33f683feb774b2d596.js",
+      "type": "text/javascript",
+      "bytes": 10234
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-PJ4EABYF.js": {
+      "file": "assets/dbe24f176f32b3243eee1b34c9ac1b304adf946572df30e3551d37fce1bf3388.js",
+      "type": "text/javascript",
+      "bytes": 4149
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-HLQOS4LS.js": {
+      "file": "assets/8c443414dcc127f8fb87dafa442c5016bab8d524b66e143ec5c406db54c52c06.js",
+      "type": "text/javascript",
+      "bytes": 16055
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-PQ5HP4ZM.js": {
+      "file": "assets/f0f21f1067a71ee79251bc73fc7d5b35ba3ea5bf501d8fddf4a3fd3074400ca1.js",
+      "type": "text/javascript",
+      "bytes": 5322
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-VFI6V3CN.js": {
+      "file": "assets/04db8480e786c0f78a32f48ad8d6cc660e6e9be0c3a73fa5a1f34c2a267621c4.js",
+      "type": "text/javascript",
+      "bytes": 6057
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-3UZ5HUEB.js": {
+      "file": "assets/798a8d2f91b38ec37c6950a177a7f1657deb107a9f02c4fade337e466fb65ef3.js",
+      "type": "text/javascript",
+      "bytes": 713
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-Z6YBZ3BI.js": {
+      "file": "assets/08facf43c5093f23cf7d6aea95ebf3d55902c95a3c0f521633cd1f3ddf53cde5.js",
+      "type": "text/javascript",
+      "bytes": 577
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-E3TUGFYJ.js": {
+      "file": "assets/cb27c16e56400c53554093f1d5f548dd0310522afe56acfce6fa12559c167dc1.js",
+      "type": "text/javascript",
+      "bytes": 3855
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-HQNR3HUE.js": {
+      "file": "assets/05eb9df047d5b37fd9cf51da9219a4cbc4767bb9d59207e90d18d6976685b581.js",
+      "type": "text/javascript",
+      "bytes": 254
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-CXJEIA5X.js": {
+      "file": "assets/cc9438efa08172506f86eb7762753586957e54c22257f0b25be9641ff858441d.js",
+      "type": "text/javascript",
+      "bytes": 124
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-VIOBX3MY.js": {
+      "file": "assets/67691a5da6bc1df519b57b2c229403971898f3c9763a6ad861c554f115def3c4.js",
+      "type": "text/javascript",
+      "bytes": 1440
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-XON5HC5A.js": {
+      "file": "assets/5b8742ba106f1660ac18861660a5a970816b8dad9e0be037c5e32c7e5353982b.js",
+      "type": "text/javascript",
+      "bytes": 374
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-W5TME72F.js": {
+      "file": "assets/5eaa474e45eaff236b60bf0f31978207f9e7959c7c73a887b11d5108f331f74c.js",
+      "type": "text/javascript",
+      "bytes": 1905
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-NFKTINJ5.js": {
+      "file": "assets/694c42741264d8670ad56740b124abfd8e38c9c6b201e4e0bdf6ac052a02a40e.js",
+      "type": "text/javascript",
+      "bytes": 26048
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-J773Y4Q7.js": {
+      "file": "assets/86fe482da4db98d5a6bcb0a7efa6ae8cfc82c93476bc4bd85e202b40174d34d6.js",
+      "type": "text/javascript",
+      "bytes": 182
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-K7BZ2232.js": {
+      "file": "assets/9fd41b7b4950da081856802969227d45d8b5310d98226fea34a3739b0023e2c4.js",
+      "type": "text/javascript",
+      "bytes": 2757
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-DUWPXM4B.js": {
+      "file": "assets/077f3d02d14b8cd61c4e638787e16e2b1d18fe51cf38061c2c333506397f262f.js",
+      "type": "text/javascript",
+      "bytes": 3627
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-3WRGQ6TP.js": {
+      "file": "assets/5aab5f013b669eebd76fb7fbab62d4e589a8c7cfe50fb143c628130074ba663f.js",
+      "type": "text/javascript",
+      "bytes": 140865
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-BW555HG3.js": {
+      "file": "assets/740937e1808fa825a2d36d58e9f57323f91f503f5fd2687ac6bb4bf6278e7e1e.js",
+      "type": "text/javascript",
+      "bytes": 6742
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-B446SWRB.js": {
+      "file": "assets/2336ddd7d95b16f5561119e564bc91a8bea1dd251fb15b06dc92b2835afe583b.js",
+      "type": "text/javascript",
+      "bytes": 12114
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-NZ32RXMT.js": {
+      "file": "assets/0aad627dfcb9418bae16acebaebcce062e2ecdfd3d8559f337005f774fdf2c92.js",
+      "type": "text/javascript",
+      "bytes": 10009
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-I73CO3HN.js": {
+      "file": "assets/3789c10d02a4923ba05b32899649304673586df8ae276d433e6744a8ac815139.js",
+      "type": "text/javascript",
+      "bytes": 1395
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-ZWG23NT7.js": {
+      "file": "assets/e2a29af60a902ad2ea8cb2a9d5af9170cfa28eccf5da87d531862582c58d029f.js",
+      "type": "text/javascript",
+      "bytes": 4219
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-I4EKU5FT.js": {
+      "file": "assets/8e8f53ee7de9018afde8b5bea9681b42170b15b39e0235c49c5a2b5eb3570381.js",
+      "type": "text/javascript",
+      "bytes": 18124
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-U5LEMLIZ.js": {
+      "file": "assets/aa85631a1a56a2edafaf437fb23040b62bc1dec93a0d837d18e61eeb2d6fd049.js",
+      "type": "text/javascript",
+      "bytes": 3134
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-VQ36TCMC.js": {
+      "file": "assets/943c67244c3dfb42bde4c8487ff31130e769a89f0fdce26ddc91a28d1b0a6bcb.js",
+      "type": "text/javascript",
+      "bytes": 9069
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-46O3E4SZ.js": {
+      "file": "assets/ea21988129865a0bcfb8e6fc648379adb9ad6141a0bb5821a34b5a44f7743edb.js",
+      "type": "text/javascript",
+      "bytes": 10240
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-XBAWW7MR.js": {
+      "file": "assets/eb169deb2d25f745856ca4553f5bfffad1eb157336b7d4129d6ae58c67553d9c.js",
+      "type": "text/javascript",
+      "bytes": 2819
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-JDMDHWNB.js": {
+      "file": "assets/7d292359e2ba8ebb9c371fabe7830820a8c18acfd8d0904ecff159b1b36f8ade.js",
+      "type": "text/javascript",
+      "bytes": 998
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-7D4ARPPZ.js": {
+      "file": "assets/4affa9140e699fee63b55b68ae243400c4d54266d0ba6ac46ee7058c49046cb4.js",
+      "type": "text/javascript",
+      "bytes": 6024
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-Y3SYALYO.js": {
+      "file": "assets/0096c0f813ace2e22b805ec3636965341a28286c298e89d924253b356fdbf3fa.js",
+      "type": "text/javascript",
+      "bytes": 9758
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-CSJEUB5G.js": {
+      "file": "assets/63ccf27919556dd32bd7e50e888bbe7ee1fe2c3f058099f225ea73eb9774f855.js",
+      "type": "text/javascript",
+      "bytes": 19860
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-OHP7M3WP.js": {
+      "file": "assets/a1deba00c0968e6700f806516d6b59fe7d03c2a50286aabfc7c335b79ed2d5e5.js",
+      "type": "text/javascript",
+      "bytes": 9241
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-MUGLWRJ4.js": {
+      "file": "assets/33007bb35573ed8ed50270d36c8e76dfeb042212037456bbc84544a37060d95d.js",
+      "type": "text/javascript",
+      "bytes": 321747
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-SVM4RLST.js": {
+      "file": "assets/caa38436b54765f44ae5c464d8f0c5cc02b2cd1a8102bc48db0288c138c01ba3.js",
+      "type": "text/javascript",
+      "bytes": 6719
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-B7GM6RMI.js": {
+      "file": "assets/5955e774435786e54e8a52ced49334754f6683a50f5e70c7c0458f8f166537a0.js",
+      "type": "text/javascript",
+      "bytes": 778
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-YQECCWGP.js": {
+      "file": "assets/f4a7bad392834d397cfeefa7285838ffd893aef2dd634476a87efbd56919a2ca.js",
+      "type": "text/javascript",
+      "bytes": 740
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-EMCL6J6P.js": {
+      "file": "assets/6da8b716a8d9462d4df0d9c1001f3c77b2d7a66a41317b581a69fb0f15726512.js",
+      "type": "text/javascript",
+      "bytes": 1905
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-IURCKGQR.js": {
+      "file": "assets/3276010f1461bfb251f7342788b0dafc95422031ee012edacb8914879bbdaad6.js",
+      "type": "text/javascript",
+      "bytes": 3705
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-D4KN7RWU.js": {
+      "file": "assets/5a02dd14b7a507b8cf09b43b1c404435f2bb6f1ad53fe471524b802516429a9e.js",
+      "type": "text/javascript",
+      "bytes": 8517
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-WCPWDC3G.js": {
+      "file": "assets/9f986c86cf8a145097d0352f6e236242039f9a55f1623f41b734119b7859461e.js",
+      "type": "text/javascript",
+      "bytes": 6496
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-7KB25XQ3.js": {
+      "file": "assets/064a578f589ce01e70940ded1d9bf4d8d35500a2123bd7fc3cbe6505d5a93fd6.js",
+      "type": "text/javascript",
+      "bytes": 9925
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-P5SXOBQD.js": {
+      "file": "assets/17eea4b0bcd3ad9661e2ee18c1a8718712f50ba5dc7f9944a24e7146ad26aeed.js",
+      "type": "text/javascript",
+      "bytes": 5081
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-DL3LYE6J.js": {
+      "file": "assets/d568f41cc6b1df7bf894eeada4ce72038f459d9214f9a800a1541a63a54c938f.js",
+      "type": "text/javascript",
+      "bytes": 7651
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-FJDLD6UL.js": {
+      "file": "assets/412f52db32c6414590c9aa583dda84955c868abb840b849aee097e49f7815606.js",
+      "type": "text/javascript",
+      "bytes": 24491
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-ADYJA6U4.js": {
+      "file": "assets/da44899c283e73d0804cbe673e0cf46deac68f26521621150eb78883a09c90a0.js",
+      "type": "text/javascript",
+      "bytes": 17509
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-P6YDGW4D.js": {
+      "file": "assets/d543f754b461451ec413cb2b5638e06e4a6f6506f12d4ee350a32629359bc1f5.js",
+      "type": "text/javascript",
+      "bytes": 3050
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-FVIJSUXJ.js": {
+      "file": "assets/70ce8bcc5afca5208f4c29e131de498d9d63e952e625728af86a906ee1df57df.js",
+      "type": "text/javascript",
+      "bytes": 4981
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-AZFRIXQH.js": {
+      "file": "assets/1407187ecb00680e63d03d85845b651e07b6b33e55ccc387690519b00349c06e.js",
+      "type": "text/javascript",
+      "bytes": 3091
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-HFRX6ISC.js": {
+      "file": "assets/4bb977474e61fa13ab0ce36610ced3ec7c3837a2266b514922211a507d55811c.js",
+      "type": "text/javascript",
+      "bytes": 49889
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-HVCQN55D.js": {
+      "file": "assets/d9d43d852e82562cf60d6aeb1892f10d102cc755bcee2c7103e0f954f38855a1.js",
+      "type": "text/javascript",
+      "bytes": 7839
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-EW5CW4Y5.js": {
+      "file": "assets/f752366279ea586074642141e2e5b944f09030c645d9cf9127f405c4ce540d1c.js",
+      "type": "text/javascript",
+      "bytes": 45438
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-W7N6QMQS.js": {
+      "file": "assets/e3f3eaee02efbd888916fe6dc99f6bbf6cecbf6cb18e177d513ea8012214dc07.js",
+      "type": "text/javascript",
+      "bytes": 816
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-JM653MDC.js": {
+      "file": "assets/70fe540d35c1107db439c4357819c2d969424036d2b31ae28dfbd6a2d91a5dad.js",
+      "type": "text/javascript",
+      "bytes": 6162
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-PYG76HNU.js": {
+      "file": "assets/ca4327f5d6cf828707961415b69d19f8181eea8df452d9d43826a5ea3a16d0c2.js",
+      "type": "text/javascript",
+      "bytes": 15150
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-SEFIPYFA.js": {
+      "file": "assets/cdde05324df5cc0ff1c4a2f2776a5e58c28fbf550e83ef6e602371b0a995c5ce.js",
+      "type": "text/javascript",
+      "bytes": 3171
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-IVDQOKOI.js": {
+      "file": "assets/21cc3a751a8157f201abc8c51eef77dcb7823285d079af4016f0635691e687e6.js",
+      "type": "text/javascript",
+      "bytes": 1408
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-M6RJQCME.js": {
+      "file": "assets/89a0581c215a75e436032a5396fe0d4c725ec3ca15da9f518c7f3cc4ed6cd640.js",
+      "type": "text/javascript",
+      "bytes": 1319
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-P6QFBZBI.js": {
+      "file": "assets/2db9faf62f2ec3507db0e895aec10c676db72047afdf390b21e0615fe3d2bf86.js",
+      "type": "text/javascript",
+      "bytes": 5957
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-QS7ZNOZM.js": {
+      "file": "assets/a1a47056fa567ca7b2a116cf5031c5b616c7f222c8998c5cf7cf54b20ca145db.js",
+      "type": "text/javascript",
+      "bytes": 7213
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-AFVD3F6F.js": {
+      "file": "assets/c246aa67f327867beccdb9e18e3c1cd50fd1b52f423a79c287e15e5c4658c9f3.js",
+      "type": "text/javascript",
+      "bytes": 4846
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-5DX2WFIB.js": {
+      "file": "assets/24c92f9583840ff3e997943ed840a796eba20f33af9e73fc4618660cd112ceea.js",
+      "type": "text/javascript",
+      "bytes": 664
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-CRDXFL5Z.js": {
+      "file": "assets/48935d7b2d2d3acec55c9a77e2f34518fb267fa1edcc0cddf9e74a82907b4818.js",
+      "type": "text/javascript",
+      "bytes": 2060
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-JW2FW7GL.js": {
+      "file": "assets/76dcbe3387b56597eb8bf5f59ca256c5973c4ed97ee5c096183613c0d419677c.js",
+      "type": "text/javascript",
+      "bytes": 8271
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-DVHM5OJV.js": {
+      "file": "assets/04510d98a4d78e44ee063d2d7c3feff4882af04aaaf6b342f8dbe301cbc53c34.js",
+      "type": "text/javascript",
+      "bytes": 37882
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-JCDD3QBJ.js": {
+      "file": "assets/c2c813dc0c16c5e3628f3e8ed6fe037b99ae745b130840eaeab61d58cd940b2f.js",
+      "type": "text/javascript",
+      "bytes": 95678
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-5PTGV5BV.js": {
+      "file": "assets/7e3c7ec1410c7265a0426f6523882c293d9ec605ae2ea434f24c3774fae9cbff.js",
+      "type": "text/javascript",
+      "bytes": 21344
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-YV2GJZMN.js": {
+      "file": "assets/ce74ad32c941489be2d6285afdd94b291962ba7edca2e17d8ad5bb12a1c9c9ee.js",
+      "type": "text/javascript",
+      "bytes": 4144
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-CDES2LEK.js": {
+      "file": "assets/deabe125606e463bbdf665e5f8bfbde3cc1dd1cae3f9b66fa2ebb252fead464a.js",
+      "type": "text/javascript",
+      "bytes": 8955
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-UWISAG5F.js": {
+      "file": "assets/5b8261c097f2baa892e1bfc5a3ffc3ff2deee7a78cb78da4a74af309d92b93c6.js",
+      "type": "text/javascript",
+      "bytes": 10851
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-GY32R5DH.js": {
+      "file": "assets/ec28a35a12b49544666cc1f2f235bafae34ac2a84389341c2d91646177da862b.js",
+      "type": "text/javascript",
+      "bytes": 620
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-GY7GKOHA.js": {
+      "file": "assets/b38313611a67910d5d0a61881db8bd397554cb5c4fa5b39bbbb508b913f222fe.js",
+      "type": "text/javascript",
+      "bytes": 2727
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-4K2LFHFU.js": {
+      "file": "assets/94f9b810c63e217a9a307d42fa8b5b4586db18a1f7505947247e95edcf7dbb71.js",
+      "type": "text/javascript",
+      "bytes": 4247
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-6PAT42JG.js": {
+      "file": "assets/b8003edf8d88b00181bf726ce006d9e037d4d3329fc44a76e0e34db107fb79c2.js",
+      "type": "text/javascript",
+      "bytes": 3427
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-PILBE37U.js": {
+      "file": "assets/38bf5840bffe09b25db7ef273735122d692f2e99754712054ae4340c699cec58.js",
+      "type": "text/javascript",
+      "bytes": 17342
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-TL4OIMSC.js": {
+      "file": "assets/d66836563123de12f14b46255eda73a5f73777d791e6f322d1ff6771461400a1.js",
+      "type": "text/javascript",
+      "bytes": 2741
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-OWPRUNJE.js": {
+      "file": "assets/39e6b58c09e65dcbca431d454d440ed677fbd30d5198fe3bbd7613026da640f2.js",
+      "type": "text/javascript",
+      "bytes": 3017
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-2MDY5XLP.js": {
+      "file": "assets/fcdabacb5c14b1a2678abbfd64322c25f31ec51bd32efc7cbbc89e869d33e88e.js",
+      "type": "text/javascript",
+      "bytes": 3323
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-VFRMBUNO.js": {
+      "file": "assets/3038e166f36ab6333ce729625faef170a44f4e7f3e7d5ed0f96ca7e8b46d7f5b.js",
+      "type": "text/javascript",
+      "bytes": 2761
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-HPBNN4XC.js": {
+      "file": "assets/b08e02d98c91de602d1234aa97e1600b749fb5cc297c7de8c78d720127f65d5b.js",
+      "type": "text/javascript",
+      "bytes": 5117
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-TJTVPSYB.js": {
+      "file": "assets/1719fac46008d95051a7d226cbdca2dac6fc31dc9e058cc930e4aa45fdc568cf.js",
+      "type": "text/javascript",
+      "bytes": 2885
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-2E2QUQP2.js": {
+      "file": "assets/f68e712f107b59a2df89b6781248d73c6a645873d0a1281ba76fa21aac1b4457.js",
+      "type": "text/javascript",
+      "bytes": 2656
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-QELNNJXX.js": {
+      "file": "assets/eea3cfba3c00fd7a8232e7795d8dc9c8cfc2d7af0cfdb8032ac145ca0d6bfef2.js",
+      "type": "text/javascript",
+      "bytes": 2444
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-NBPKLIZD.js": {
+      "file": "assets/a79b5b8c1f6e62a74e6a587e0d8b51522ef2b4f8ed4a9fa17195cc082bc0d76d.js",
+      "type": "text/javascript",
+      "bytes": 2596
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-KM6ZCEWM.js": {
+      "file": "assets/c7ea915c0a7ebf11ca80b32c1753d7634eed93c5ce14e0449b0e9568ba824dbd.js",
+      "type": "text/javascript",
+      "bytes": 8820
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-5I6XZ6JG.js": {
+      "file": "assets/d00a0e04db087b08e17426ebccad50eb73ee54024e9694a5080ac8c03468b53a.js",
+      "type": "text/javascript",
+      "bytes": 5221
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-O3V4OOSM.js": {
+      "file": "assets/2387ce2a29f6d6d8f6a9d57b0412cfdbba3195e58c26d6ee1c6d74aa96010ecc.js",
+      "type": "text/javascript",
+      "bytes": 6068
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-PDMQJQVY.js": {
+      "file": "assets/0880a349fdf71bb8326c8357fc9a6b18d273c0f6f25aac179183ffecd6e17bc2.js",
+      "type": "text/javascript",
+      "bytes": 572
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-5TF6H65R.js": {
+      "file": "assets/f400be40327307523044ef4f5b86c43dbd459d8520272909d77293aa9e1ccd7f.js",
+      "type": "text/javascript",
+      "bytes": 2742
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-3VAR64RB.js": {
+      "file": "assets/ef8d2de92eeebc18765ab3158693016d8dc4c45474f6c9ce153f4c8c1cea9b4f.js",
+      "type": "text/javascript",
+      "bytes": 34773
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-5KQQLAIR.js": {
+      "file": "assets/943cfae7bbc91efeea214c03dd54b19468390f7c30c0fbd0962ae449f8f10d57.js",
+      "type": "text/javascript",
+      "bytes": 5979
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-BJYPYJYB.js": {
+      "file": "assets/9b80ed2061cfb3212337b9d64dbc709ace4cafd3236ca3c59ef38585b6913fa7.js",
+      "type": "text/javascript",
+      "bytes": 737
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-BFY25JDC.js": {
+      "file": "assets/593a3058669910eb0a66becb09d064313fd8f8f065899cb8d6bcaf041fc24d7d.js",
+      "type": "text/javascript",
+      "bytes": 352
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-V27YOXNZ.js": {
+      "file": "assets/db1d15e1a0a11c3b9b83411b17b276ff8a27c84de2664716ce07c588e3a9d82c.js",
+      "type": "text/javascript",
+      "bytes": 139885
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-6E7DF2XR.js": {
+      "file": "assets/fbb4b440223ad993692f9b2ee11bdbf0b804bac60d778a690f6a612cb72419b0.js",
+      "type": "text/javascript",
+      "bytes": 45998
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-JBFQXWJB.js": {
+      "file": "assets/0780b1b873c9b47a0a52badb6a2570bcaa71e61848d4dea96bc6b623f2ae3543.js",
+      "type": "text/javascript",
+      "bytes": 56288
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-IBNRXDRW.js": {
+      "file": "assets/eb9b3049de88388dbd54b356d4c5e2c90eff60144af2075c4db5cbed8ed98278.js",
+      "type": "text/javascript",
+      "bytes": 2647
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-252N6YTL.js": {
+      "file": "assets/84593aa1a83e4dd91c84209ebc782e0d7fa664fd25ad8d3313217dfc80ca9960.js",
+      "type": "text/javascript",
+      "bytes": 118
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-EHA44W3C.js": {
+      "file": "assets/0610fda93c3af21dccff80d8e8d00a988d717b8410edb0fe39c140dca0599a38.js",
+      "type": "text/javascript",
+      "bytes": 7875
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-IUFUCVCA.js": {
+      "file": "assets/efd28d6f2952a90e935ae0df7e5fa9ca98433526bed63b9c3fe471f7c1f4e6c4.js",
+      "type": "text/javascript",
+      "bytes": 9305
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-ADXU2WDK.js": {
+      "file": "assets/c63f061b2a718c4d2b6f4b584bc324d60b2c434731bee84036a31ef229490811.js",
+      "type": "text/javascript",
+      "bytes": 5760
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-XRWNBZE7.js": {
+      "file": "assets/355982160910bedb224c28b57666a453f6df8135066e1592d6d5421ed7329f49.js",
+      "type": "text/javascript",
+      "bytes": 21331
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-DW2FOBZR.js": {
+      "file": "assets/11abf94209008af8b909c3c35445cb1d970db3e6814e883b4392327d4bf9f23d.js",
+      "type": "text/javascript",
+      "bytes": 2520
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-DM2Z32FS.js": {
+      "file": "assets/e287cc8d8be5637a72584ea28a3bd0b0ff2406df6cf85b951c2a60a597605c97.js",
+      "type": "text/javascript",
+      "bytes": 3917
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-JNVPG7DR.js": {
+      "file": "assets/811db8d4394ad5d2ebb7ad05bf46177deedfa73992aa7a727e72d4c5d5fb8c08.js",
+      "type": "text/javascript",
+      "bytes": 2665
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-SVM4SSSB.js": {
+      "file": "assets/6fc38ddee2370a9233dcd00b70fac8b318d5ad3f61a4e7725b5b2fe52dadd20f.js",
+      "type": "text/javascript",
+      "bytes": 3104
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-RYQDDNHT.js": {
+      "file": "assets/a238415a9c5d32201858c8ec39944e8afd5524c0d19539c13ff75b316d993dfe.js",
+      "type": "text/javascript",
+      "bytes": 12971
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-67KMXXXO.js": {
+      "file": "assets/84352efaf8f306fc28378039212a00611e544ecbca7f7bead78a7724e1eda485.js",
+      "type": "text/javascript",
+      "bytes": 343
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-HBJYLE3I.js": {
+      "file": "assets/127d204aa0dccae38009c19d1b18759c6a6635ad5921a4ec687718add9b33092.js",
+      "type": "text/javascript",
+      "bytes": 5228
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-OZWIS2C7.js": {
+      "file": "assets/d8df0b01e24a673e33a3a389db5f0010f319c10c1572bbd4d0a75d9eb5626399.js",
+      "type": "text/javascript",
+      "bytes": 1590
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-6NY6DCU7.js": {
+      "file": "assets/4c303c2709775cfa565b1efd6734d07cf4f91e30553c017db6d4ee1c433e8cba.js",
+      "type": "text/javascript",
+      "bytes": 4884
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-ZNIHKSMO.js": {
+      "file": "assets/8eed0348219586b732e950546a820cea2d5995f96e56eb602cc5d0be61a86f13.js",
+      "type": "text/javascript",
+      "bytes": 6424
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-DONMFR5W.js": {
+      "file": "assets/0626d8ae98643b9e8d2dbceaf291d7ad1491706a7ff27c37853b6be695a116f9.js",
+      "type": "text/javascript",
+      "bytes": 6759
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-AKNQI7A4.js": {
+      "file": "assets/3b977b7e5a627dacb756dc72464c4bfc619fe2b646ce7f73321df7aa98dffc89.js",
+      "type": "text/javascript",
+      "bytes": 1324
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-LD5AF2KZ.js": {
+      "file": "assets/536d8518cdf4bfcdb6982b991752463da8e2e1d9dad768bbd9b8360929602c0f.js",
+      "type": "text/javascript",
+      "bytes": 683
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-LFTHEJUC.js": {
+      "file": "assets/069c13ad7fb8a7f9329003a59fd8dafe73bfdcc7a79a20268798b533d06a0f04.js",
+      "type": "text/javascript",
+      "bytes": 330
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-DVXFHYCM.js": {
+      "file": "assets/02e2926f6b75ff68d808b49ab0ffea1cee4531298c3072def9fb3fde6f4f59c7.js",
+      "type": "text/javascript",
+      "bytes": 350
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-BX7G2QKB.js": {
+      "file": "assets/7ae5eb558031899675e453c9a7390ba18483f6589fede13d2c4bad029a59c15f.js",
+      "type": "text/javascript",
+      "bytes": 3004
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/viewer.js": {
+      "file": "assets/66e1d6bb752dc95ba1a4e0b8c624425e0656242eb9be380aca1a364b3431ad49.js",
+      "type": "text/javascript",
+      "bytes": 12358
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-ARNJ6XRL.js": {
+      "file": "assets/09bd37bc4117fe49eba920d993cf9173fd911c6641d9a920c9a8f8fdfd0173ed.js",
+      "type": "text/javascript",
+      "bytes": 1896
+    },
+    "https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-BAXORNF7.js": {
+      "file": "assets/6f82fc9f63cf6b7d975f85acd4c674f2873de4d3ccb32fa6b990afbf4106d76b.js",
+      "type": "text/javascript",
+      "bytes": 4273
+    },
+    "https://consentcdn.cookiebot.com/sdk/bc-v5.min.html": {
+      "file": "assets/fbef82e7a04066bf592eb24e741234455800d2f06bd44ce50269d889838894e5.html",
+      "type": "text/html",
+      "bytes": 636
+    },
+    "https://consent.cookiebot.com/6e5c0531-6704-4d02-a869-9588c5e1412d/cc.js?renew=false&referer=readymag.website&dnt=false&init=false": {
+      "file": "assets/e26e069b779b2f323bd455cd11f333c6928773d52264cfbd6763655bf4bbfda0.js",
+      "type": "application/x-javascript; charset=utf-8",
+      "bytes": 434361
+    },
+    "https://fonts.googleapis.com/css?family=Montserrat+Alternates:400%7CLilita+One:400&subset=latin,vietnamese,khmer,cyrillic-ext,greek-ext,greek,devanagari,latin-ext,cyrillic": {
+      "file": "assets/ef134b77e4f112c63146561f397ac7efe323309340240528ff5bd9410f7cff74",
+      "type": "text/css; charset=utf-8",
+      "bytes": 2768
+    },
+    "https://my.readymag.com/get_user_cookies.1796932910733": {
+      "file": "assets/c9c9a1af7bf45792dea5593db2edea022d3a5a4fa8c1301200e1643e6b44c2bf",
+      "type": "text/html; charset=utf-8",
+      "bytes": 6805
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-8eca70e5-074a-4950-b6b2-57d84858cfd8.png?w=712&e=webp&nll=true": {
+      "file": "assets/63235cd27c493d5ccc4f6aa0fbbbc2dca27177aeaeb795bcd5ff74efd84cef8a.png",
+      "type": "image/webp",
+      "bytes": 94848
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-8daf343d-96ca-416b-a03b-ba19176756b6.png?w=622&e=webp&nll=true&cX=0&cY=1&cW=670&cH=376": {
+      "file": "assets/a8f8ce17b7f26ebf79b2254761c13310680ede584f60e6cda3144df2eebfc7ef.png",
+      "type": "image/webp",
+      "bytes": 106906
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-8e662f77-f40c-46a3-907f-c7dc56dfc051.png?w=672&e=webp&nll=true&cX=8&cY=0&cW=938&cH=314": {
+      "file": "assets/8546fe38865620812ea1170ab0ae329fd8e87727fe72b24855c347d101769707.png",
+      "type": "image/webp",
+      "bytes": 102954
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-c2903493-0a55-45e4-8411-ee40445224ec.gif": {
+      "file": "assets/87070b95086f9b0aca6d5d1323e1690db452b21e79f33747de6835fce76c362e.gif",
+      "type": "image/gif",
+      "bytes": 32950
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-6ea424f6-7f29-41e9-9dbc-640deff204a2.png?w=638&e=webp&nll=true&cX=1&cY=0&cW=661&cH=300": {
+      "file": "assets/767b64fdff7baa658ddb0c6bf626ef38c2d635dcc738d90a0b9c364784fcb21b.png",
+      "type": "image/webp",
+      "bytes": 126418
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-fa7cd802-2235-4bbb-b0cb-af4737e1e6d2.gif": {
+      "file": "assets/ff00d7654faf788449d5ff3d36485b7538d2fb683d029360ffac4eb44e6a9250.gif",
+      "type": "image/gif",
+      "bytes": 217771
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-075735c4-78ff-464b-a14f-14884be3dc6a.gif": {
+      "file": "assets/efc727f49cbdfde632272e577df17d87bf742affa2b899d82645614b60f1b0b7.gif",
+      "type": "image/gif",
+      "bytes": 272352
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-f98a172e-5c7f-4b81-a201-c642a84cada6.gif": {
+      "file": "assets/ea235677cdaa5961cdc1c0cf2d8ab253e458430d278d290aa2bcc05189d1fdd2.gif",
+      "type": "image/gif",
+      "bytes": 547396
+    },
+    "https://fonts.gstatic.com/s/lilitaone/v17/i7dPIFZ9Zz-WBtRtedDbYEF8RQ.woff2": {
+      "file": "assets/d2575d4fa3632580aafcbcdf6978b3b57e144b90cf5bd9c2c98194f28b869704.woff2",
+      "type": "font/woff2",
+      "bytes": 10672
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-5e5fd99c-b9ea-44ac-94df-ff607b4e4dd4.gif": {
+      "file": "assets/c0f59ded829748261c629d39ec868073c55b7dfedbaa0a60a1dd14b97b294d1d.gif",
+      "type": "image/gif",
+      "bytes": 193726
+    },
+    "https://www.youtube.com/embed/K1j-LxsNcYY?autoplay=0&mute=0&controls=1&origin=https%3A%2F%2Freadymag.website&playsinline=1&showinfo=true&rel=0&iv_load_policy=3&modestbranding=1&wmode=opaque&enablejsapi=1&autohide=1&html5=1&vq=hd1080&widgetid=1&forigin=https%3A%2F%2Freadymag.website%2Fu278345207%2F5364061%2F&aoriginsup=1&vf=1": {
+      "file": "assets/c7307030bcf785f4b2c8d211951a2aec75bc0488bcaf9dd626eafb14a31e2d7e",
+      "type": "text/html; charset=utf-8",
+      "bytes": 158800
+    },
+    "https://www.youtube.com/s/_/ytembeds/_/ss/k=ytembeds.base.yjevwqRYigk.L.W.O/am=AAAAAEAAADg/d=1/br=1/rs=AGKMywGCsNKq_mLoySKYlHXfgsLasJQwjg/m=root,base": {
+      "file": "assets/2c0c908dc699fbeefd637bc1d6015d2b8fb2b141d0cf49c321d1abcfc55772f7",
+      "type": "text/css; charset=UTF-8",
+      "bytes": 13706
+    },
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2": {
+      "file": "assets/20b535fa80c8189e3b87d1803038389960203a886d502bc2ef1857affc2f38d2.woff2",
+      "type": "font/woff2",
+      "bytes": 40128
+    },
+    "https://www.youtube.com/s/player/b6fad11a/www-player.css": {
+      "file": "assets/1cfe00aaccce1620d61fe04d9f378a9747cca9833822ca8c517742af87940069.css",
+      "type": "text/css",
+      "bytes": 562554
+    },
+    "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.uZ9xzvzgnBY.es5.O/am=AAAAAEAAADg/d=1/excm=base,root/br=1/rs=AGKMywEIMLB9oAfBAHCK50bmPVFa0oWxtg/m=root,base": {
+      "file": "assets/1eae2333ffe652e1b9ee37f8680563cf745bab326eedd830a829249951fdcfac",
+      "type": "text/javascript; charset=UTF-8",
+      "bytes": 565535
+    },
+    "https://www.youtube.com/s/player/b6fad11a/player_embed_tcl.vflset/en_US/base.js": {
+      "file": "assets/1a0a1e726e47ae2e51955dedf165203e6ea15e0e1abd9d91eaf60905004acdea.js",
+      "type": "text/javascript",
+      "bytes": 2279701
+    },
+    "https://www.youtube.com/s/_/ytembeds/_/js/k=ytembeds.base.en_US.uZ9xzvzgnBY.es5.O/ck=ytembeds.base.yjevwqRYigk.L.W.O/am=AAAAAEAAADg/d=1/exm=base,root/excm=base,root/ed=1/br=1/rs=AGKMywGekHHaUrDtMObjX3t09K331No9Ag/m=r78Drb": {
+      "file": "assets/8405221ac59bc7b8ba095f4739aa5c6a527f5d91b202c15f7d561a4bd8b65903",
+      "type": "text/javascript; charset=UTF-8",
+      "bytes": 1084743
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-e603dd21-8ee0-49ed-b29d-37838ad59f4d.png?w=217&e=webp&nll=true&cX=1&cY=0&cW=249&cH=333": {
+      "file": "assets/abf486d25f063cd6d7bd88ce95e0b9177dc0932a0bc84781f737491239b930d3.png",
+      "type": "image/webp",
+      "bytes": 56660
+    },
+    "https://static.doubleclick.net/instream/ad_status.js": {
+      "file": "assets/eed0dc1fdb5d97ed188ae16fd5e1024a5bb744af47340346be2146300a6c54b9.js",
+      "type": "text/javascript",
+      "bytes": 29
+    },
+    "https://www.google.com/js/th/kv5RSc10uL9AthgHmHysrecEYZ-3l0uTJypWFR33gL8.js": {
+      "file": "assets/92fe5149cd74b8bf40b61807987cacade704619fb7974b93272a56151df780bf.js",
+      "type": "text/javascript",
+      "bytes": 64535
+    },
+    "https://i.ytimg.com/vi_webp/K1j-LxsNcYY/sddefault.webp": {
+      "file": "assets/0cc4d140d33c9154a0cb6b596a4c9c72b153d3ba2f62d7a5a9b88b520678de80.webp",
+      "type": "image/webp",
+      "bytes": 19804
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-8c4843f2-44f3-456b-b643-bc65dabe6cce.png?w=1125&e=webp&nll=true&cX=0&cY=0&cW=1365&cH=768": {
+      "file": "assets/f6a6194e2cf5bafbad4ac7a7116c8a96e08d663e46b21e24334b139e67c24fd4.png",
+      "type": "image/webp",
+      "bytes": 126462
+    },
+    "https://readymag.website/u278345207/5364061/2/": {
+      "file": "assets/d392def9ff54a245ba77655dc596c9b72ffabdf1462e519d9fae8cef6f190526",
+      "type": "text/html; charset=utf-8",
+      "bytes": 88506
+    },
+    "https://my.readymag.com/get_user_cookies.1796932917056": {
+      "file": "assets/c9c9a1af7bf45792dea5593db2edea022d3a5a4fa8c1301200e1643e6b44c2bf",
+      "type": "text/html; charset=utf-8",
+      "bytes": 6805
+    },
+    "https://fonts.gstatic.com/s/montserratalternates/v18/mFTvWacfw6zH4dthXcyms1lPpC8I_b0juU0576fQOJ0.woff2": {
+      "file": "assets/05bb2cd7e8f35e884009a0dc5741e2e3761bd46fc34e2e452eeebf81ab4bc8da.woff2",
+      "type": "font/woff2",
+      "bytes": 13200
+    },
+    "https://fonts.gstatic.com/s/montserratalternates/v18/mFTvWacfw6zH4dthXcyms1lPpC8I_b0juU0566fQ.woff2": {
+      "file": "assets/95071720c538bbb0333bd0e3e969ef50ed1e174f21bb8897fb4207e59d043b1f.woff2",
+      "type": "font/woff2",
+      "bytes": 21916
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-dd67474a-f36e-4516-8c36-12d86b14b436.png?w=60": {
+      "file": "assets/c77ebe5f4d54bd9e962263d929bfab5fcd916ab4757e117590da6d5a309fb1bc.png",
+      "type": "image/webp",
+      "bytes": 2452
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-3df88914-4075-44df-bc59-debf9e68f12e.png?w=63": {
+      "file": "assets/5560c7c863158d7bc05497dcdf58a09c938ba6be2e3d4df1d3e0885c7d66439c.png",
+      "type": "image/webp",
+      "bytes": 2544
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-c5486416-cfc5-4c45-bb09-7939b8dcd7e3.png?w=63": {
+      "file": "assets/5560c7c863158d7bc05497dcdf58a09c938ba6be2e3d4df1d3e0885c7d66439c.png",
+      "type": "image/webp",
+      "bytes": 2544
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-513e17cd-39fb-435b-bb58-ca1d7e8b0650.png?w=63": {
+      "file": "assets/5560c7c863158d7bc05497dcdf58a09c938ba6be2e3d4df1d3e0885c7d66439c.png",
+      "type": "image/webp",
+      "bytes": 2544
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-82723efe-8a37-4c4f-b673-d9cc8bb42338.gif": {
+      "file": "assets/5e464d473d34a5f1eb46958d25de5e15eb664f341ec8a51fb258d3eb2e54ef3f.gif",
+      "type": "image/gif",
+      "bytes": 22350
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-64428ca0-09ad-4e5a-830f-569323723aa1.gif": {
+      "file": "assets/a2689c2b201e67b5cb9944e1bace83bf31b36a016d51be5179c0ac5401c421c7.gif",
+      "type": "image/gif",
+      "bytes": 1379
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-4dca39ee-3259-4b90-9efa-fb74c2926131.gif": {
+      "file": "assets/fc362d4fd13b3a061f8e72f681249517debf17fc24ac0263638d6e8da495c7bb.gif",
+      "type": "image/gif",
+      "bytes": 3603
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-2cccc0aa-acb3-494f-a53e-156c2b19a1fe.png?w=63": {
+      "file": "assets/5560c7c863158d7bc05497dcdf58a09c938ba6be2e3d4df1d3e0885c7d66439c.png",
+      "type": "image/webp",
+      "bytes": 2544
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-bd0d40af-2c32-4029-99b4-2128e35b3073.gif": {
+      "file": "assets/cdf80008b7504e972f0f3e26c751a6e59ecec87abc0b5fd21c6a374ecbad65c8.gif",
+      "type": "image/gif",
+      "bytes": 59743
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-8f2a81aa-7ada-451d-81aa-ebd3017a7b24.gif": {
+      "file": "assets/c7a62418e6c650a05270fd8c274a398033ae4d4414fa0af93d7d568c27154171.gif",
+      "type": "image/gif",
+      "bytes": 32392
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-e2e756d4-4a11-422c-89fd-608005aa28ad.gif": {
+      "file": "assets/e6014b169fb90ac9354be94f0afcf07a22a697facfc0bb88ffa9d3b3cdf3dea5.gif",
+      "type": "image/gif",
+      "bytes": 133759
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-106fe76d-00e1-42b4-be0b-ef009d3607e7.gif": {
+      "file": "assets/dd767ed2c7353c77a1c4c4590ee33a369fc072fc0a96ed0a09c7f6124822d881.gif",
+      "type": "image/gif",
+      "bytes": 711249
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-28549cae-63f1-451c-8529-156c45dc6f2f.gif": {
+      "file": "assets/9d9ba24c5f99c1cc5106f99a60836e9941e32d5078469a1504a8cc9f281f32c7.gif",
+      "type": "image/gif",
+      "bytes": 542848
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-841c0987-58c7-4afd-bfa9-c66e70db587e.png?w=602&e=webp&nll=true&cX=0&cY=3&cW=1487&cH=1480": {
+      "file": "assets/b1267cd16fae1bd8815ee746a96fad45f8ebda6ee710be66e1eb66f61c0365ea.png",
+      "type": "image/webp",
+      "bytes": 72172
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-00f0e960-51dc-4810-b747-6010793f91ad.png?w=458&e=webp&nll=true&cX=0&cY=1&cW=1334&cH=1334": {
+      "file": "assets/d2ffd8f76100829084504a1fe736ebd2e5877c383375683364bc5648687366d4.png",
+      "type": "image/webp",
+      "bytes": 83496
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-3aedf125-7167-4dc0-8a5f-1af665ac974c.gif": {
+      "file": "assets/81c24ee610ac95d43a3cf2b1d67ba78fa134f943f6beefc76c18e6aee039fbad.gif",
+      "type": "image/gif",
+      "bytes": 1333781
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-5045a385-e26c-41c7-90cd-0624455e6274.png?w=368&e=webp&nll=true&cX=1&cY=0&cW=1165&cH=1209": {
+      "file": "assets/fcef9ea63a49b606ccb7caa3db068acccdc4bce05f53a45c7409d8eefd65f7ed.png",
+      "type": "image/webp",
+      "bytes": 66028
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-269979cf-111e-4238-a537-5682c757c815.png?w=602&e=webp&nll=true&cX=0&cY=5&cW=1996&cH=1987": {
+      "file": "assets/4a802ae1ab1513a011b50c3a65ebdc092f13b6f401708f043176263b930e67c5.png",
+      "type": "image/webp",
+      "bytes": 70996
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-b6136aa6-1ed7-4aa0-b79b-b061e6aa897b.png?w=509&e=webp&nll=true&cX=0&cY=1&cW=1945&cH=1945": {
+      "file": "assets/e1a886f9421cae31a285a4778c08be4620e05f9580c79067284a854b8f8542df.png",
+      "type": "image/webp",
+      "bytes": 81292
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-eeb8b585-640b-482c-acf8-a6e52cd3d1a8.png?w=619&e=webp&nll=true&cX=1&cY=0&cW=1648&cH=1551": {
+      "file": "assets/44eeed43207b6fe7306f4c4efb974306dfc59f52e8d6f581458f1fc11ed2109c.png",
+      "type": "image/webp",
+      "bytes": 119590
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-8e468cc6-b5f3-4f24-91d5-6bed702661bc.png?w=661&e=webp&nll=true": {
+      "file": "assets/4b24b760e7d248de309e3fedefb81339a3f5d537627e8022cfbdc80339ae8faf.png",
+      "type": "image/webp",
+      "bytes": 105556
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-ff0755e9-3bf3-4272-a982-b64f2da6ebdf.png?w=903&e=webp&nll=true": {
+      "file": "assets/01420ed43d61b6d01c6122e2b4ddf16b8b1770e86b54a6b9372c274577548806.png",
+      "type": "image/webp",
+      "bytes": 212312
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-06d68401-ab3e-4b53-aa29-85773a465926.png?w=976&e=webp&nll=true": {
+      "file": "assets/2dfdb0eb3b2942a9078f17727f9dcf81fae161939cd2f23ceeac3a5fbcd344e2.png",
+      "type": "image/webp",
+      "bytes": 215172
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-12a15180-6b56-498b-b527-ebcfe4771a3e.png?w=683&e=webp&nll=true&cX=53&cY=0&cW=1294&cH=1400": {
+      "file": "assets/001aa994a593904eee59fdbc4aff94eadb05d8995343456b071d7a68d3742066.png",
+      "type": "image/webp",
+      "bytes": 345438
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-dcb811c0-772c-4359-87b9-d7d6793c93c9.png?w=1013&e=webp&nll=true": {
+      "file": "assets/aea0eb8e078d29a1bf7a2debe9c362c25526d3400cbdbc8aa028f2314859e9d5.png",
+      "type": "image/webp",
+      "bytes": 281728
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-05ef6729-5853-47a4-b462-76590bcc75a0.png?w=731&e=webp&nll=true&cX=0&cY=100&cW=2736&cH=2536": {
+      "file": "assets/edd6959845e7d7632737f9ccf869ade3a7ac31d030a3744333a6a6ea8f07ca83.png",
+      "type": "image/webp",
+      "bytes": 246206
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-d33d6f48-b614-4708-9043-d0fdd80e5de4.png?w=63": {
+      "file": "assets/5560c7c863158d7bc05497dcdf58a09c938ba6be2e3d4df1d3e0885c7d66439c.png",
+      "type": "image/webp",
+      "bytes": 2544
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-484d7ab0-33e1-48d5-a79a-72cd6960c8c3.png?w=63": {
+      "file": "assets/5560c7c863158d7bc05497dcdf58a09c938ba6be2e3d4df1d3e0885c7d66439c.png",
+      "type": "image/webp",
+      "bytes": 2544
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-ee6ff299-f639-41ec-af70-aaa34b827a66.png?w=63": {
+      "file": "assets/5560c7c863158d7bc05497dcdf58a09c938ba6be2e3d4df1d3e0885c7d66439c.png",
+      "type": "image/webp",
+      "bytes": 2544
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-f90841d4-e759-44a5-80ca-79f6cdecd5c0.gif": {
+      "file": "assets/dd3112ceb84916c7134f7672220162a0c5d971dbfd19632b02e899cabd4ba258.gif",
+      "type": "image/gif",
+      "bytes": 11082
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-71f8ac9b-2dbc-4c37-8b13-03d8e92e9c22.gif": {
+      "file": "assets/3b43346018431298a78c4c68acf4777bf6fbfe08771a96673e218bbd02b86d91.gif",
+      "type": "image/gif",
+      "bytes": 15605
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-df4ae220-09c5-4d4f-9700-adf4bbbfa5c8.gif": {
+      "file": "assets/a906c29f737bb5b012a991e6fd7cec10bcf83443e10145b318303d24bd3aa0d8.gif",
+      "type": "image/gif",
+      "bytes": 4876
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-7b85f035-5684-46f5-ab21-006256aaaac8.gif": {
+      "file": "assets/f859d1c77ababb9f4ed411ebbb321b70dbc6d551fe9c761e5805aee486d14b4d.gif",
+      "type": "image/gif",
+      "bytes": 9972
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-76904a6c-dfde-4cab-a4e1-112098280718.gif": {
+      "file": "assets/91b388da30e0e2837d23a03490b808dd0ecc380536dd61733045fed6de3741a0.gif",
+      "type": "image/gif",
+      "bytes": 7223
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-93f63c07-68f2-404a-8832-5d5882c1cbcd.gif": {
+      "file": "assets/93b3949a0225063a919f82977229ae84d936bf5b7319d3b3720ed2738a488cfe.gif",
+      "type": "image/gif",
+      "bytes": 143068
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-08cf4ecb-302d-43db-a16a-966370989d35.png?e=webp&nll=true": {
+      "file": "assets/59781365ad0cc5f7e66efdf226e90ab392c88cbdbebc3c7cdce901ca8c66d6e5.png",
+      "type": "image/webp",
+      "bytes": 15808
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-472a49f6-0476-429e-84d8-f7ebb3c85a3d.png?e=webp&nll=true&cX=36&cY=0&cW=364&cH=400": {
+      "file": "assets/4b1bb6c238d652d9e3eaad3e9a369c436364bbea9536df84f1a7d7707aa02bda.png",
+      "type": "image/webp",
+      "bytes": 86014
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-7f20045e-0ea3-42d6-b6a8-04475210bd44.png?w=495&e=webp&nll=true": {
+      "file": "assets/fc1640afd1810fcbfb124facbfa4280dd44a254c35ce33c54fb3ab58d1ba57ce.png",
+      "type": "image/webp",
+      "bytes": 119288
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-6a9371b8-c35f-444b-bc75-cd4e29b4d753.gif": {
+      "file": "assets/f3731253294e1d0ba9b4f38f658e34339504ec572e116b8faeca27c34b850f97.gif",
+      "type": "image/gif",
+      "bytes": 438353
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-2d131001-7adf-4608-89e6-dade796bbdf8.png?w=413&e=webp&nll=true&cX=0&cY=1&cW=1033&cH=935": {
+      "file": "assets/bab01935afb7e785b59ab0c72bbe3d37061a93cbcaa49fd9c5ab4d73fc8d06e2.png",
+      "type": "image/webp",
+      "bytes": 58006
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-8993b755-79d1-472d-9233-7b06f68e4d7b.png?w=633&e=webp&nll=true&cX=1&cY=0&cW=2240&cH=1523": {
+      "file": "assets/f12ff70a6fb8eb602276c34d75044ae6993e1db49d3bdaea666b04cea54bf20e.png",
+      "type": "image/webp",
+      "bytes": 115354
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-0b96a782-1a3b-4a61-bc44-06af6b93a71f.png?e=webp&nll=true": {
+      "file": "assets/2d63797c906e918daba72dce3b1e5c6376ebf7863b7f6991593c6d7ce1ea0499.png",
+      "type": "image/webp",
+      "bytes": 203886
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-d84ef1dd-243f-401e-a8b4-2323356c7287.png?w=689&e=webp&nll=true&cX=0&cY=3&cW=2295&cH=1780": {
+      "file": "assets/14a4d010b8f13ffa57322bdb26bf3f9c999744e397f843a07c83f8f90e640fcd.png",
+      "type": "image/webp",
+      "bytes": 166534
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-4ddc75dc-4861-4f54-8270-7f4431929fe9.png?w=1013&e=webp&nll=true": {
+      "file": "assets/fc4aaa567bb514750fdfe1feb9dbb51ff48e427dd9974e835a37e16fc5efdd1b.png",
+      "type": "image/webp",
+      "bytes": 302362
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-602e7332-eb5f-4c08-ad1e-58f953bcc6ef.png?w=824&e=webp&nll=true": {
+      "file": "assets/99781a8bc55de488170bb8a926509f9471ea24c9a4c9c1f25af168656bae6626.png",
+      "type": "image/webp",
+      "bytes": 370512
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-d8689152-f867-4028-ad17-d1db9c5fff8f.gif": {
+      "file": "assets/34d7708a0f09cb317b1a73743c4ec6656d1edc015d4de45700df98d83536f3ed.gif",
+      "type": "image/gif",
+      "bytes": 15587
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-b855e3b4-1cf2-48c9-a0a5-4c0fc3af731e.png?w=63": {
+      "file": "assets/5560c7c863158d7bc05497dcdf58a09c938ba6be2e3d4df1d3e0885c7d66439c.png",
+      "type": "image/webp",
+      "bytes": 2544
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-8bbead1c-37e1-490f-b406-54ce11555f62.gif": {
+      "file": "assets/0629bcef9247221a8ae80235bfa0ad469a0e3c47d0cad495ab0eefb9643692ef.gif",
+      "type": "image/gif",
+      "bytes": 1234176
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-fccdea07-00df-479c-9c2d-4e1f73e6c372.png?w=63": {
+      "file": "assets/5560c7c863158d7bc05497dcdf58a09c938ba6be2e3d4df1d3e0885c7d66439c.png",
+      "type": "image/webp",
+      "bytes": 2544
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-5db61a11-2b1c-4a2c-a4b5-9e4452d58df7.gif": {
+      "file": "assets/7c81a045e93eaca042d92728167fa2bb7a2b3089939067547e214ad2d921704b.gif",
+      "type": "image/gif",
+      "bytes": 29934
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-909cc30b-20d6-488f-b3f3-654d7612303f.gif": {
+      "file": "assets/adeb71ea306719ef741fbba6190ea8e63b4e764232e7df44b3bb7499eff05e38.gif",
+      "type": "image/gif",
+      "bytes": 60831
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-9175d741-8022-4f81-b909-69dd798f38cc.gif": {
+      "file": "assets/7c06719511fb4eca33be7dc347a3f3762d1c69b9a6ab3d7525abdb1ca296f7d5.gif",
+      "type": "image/gif",
+      "bytes": 76634
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-f563f07d-b77a-44b4-a10d-020e1d83db70.gif": {
+      "file": "assets/97e5ac497e87b10c48bba30cf09f747e90ac37221aea1699a2189137e687ea01.gif",
+      "type": "image/gif",
+      "bytes": 161151
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-47bf4c88-ff45-4ed4-8250-2ef9a4239be3.png?e=webp&nll=true": {
+      "file": "assets/2d083b3634d114461b86847627575f438c284b07896862d6ba41e901d61c6fc6.png",
+      "type": "image/webp",
+      "bytes": 206984
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-6f3f8f86-e088-4251-b465-01039c74585b.gif": {
+      "file": "assets/33b77ccff048a2c7a2de575b2e9753cf3ebf57d1061fdb089b2977d378f6c10b.gif",
+      "type": "image/gif",
+      "bytes": 431678
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-f7807af3-819a-4e83-9bd9-af1a1df2b817.png?e=webp&nll=true&cX=0&cY=0&cW=540&cH=303": {
+      "file": "assets/818bb04f415ac59fda36ccc6a5f6bc3029f5f85aa198f57ecc2e84ef6d5e097b.png",
+      "type": "image/webp",
+      "bytes": 150930
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-7cb31b79-8990-4f6d-b27e-c0e59e1de431.png?w=1013&e=webp&nll=true": {
+      "file": "assets/7e1338cbf6bae57b79e83653aa77e6bab6166b9c46cf713b56d198f4fcc5c2ea.png",
+      "type": "image/webp",
+      "bytes": 507440
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-3feb65e9-eb40-458c-9267-8137f7d86515.png?w=1013&e=webp&nll=true": {
+      "file": "assets/b4934afd416259ad8820bbd8aaac1a94271cdc4e723bc61e5e3e43b3c1c3f60b.png",
+      "type": "image/webp",
+      "bytes": 492020
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-a3090cb1-56d3-4d72-80fd-edfa73bdc8dc.png?w=835&e=webp&nll=true": {
+      "file": "assets/79762e9c30895579672f7c5bb61a3dad1d88f9eaab5e1cd8fec502b86cf0ac27.png",
+      "type": "image/webp",
+      "bytes": 402894
+    },
+    "https://readymag.website/u278345207/5364061/5/": {
+      "file": "assets/c0bb7f85626f8c19f49c63f0d751cb4fb6d1f1ede7520e59c60426ae4e1ba861",
+      "type": "text/html; charset=utf-8",
+      "bytes": 88437
+    },
+    "https://my.readymag.com/get_user_cookies.1796932923647": {
+      "file": "assets/c9c9a1af7bf45792dea5593db2edea022d3a5a4fa8c1301200e1643e6b44c2bf",
+      "type": "text/html; charset=utf-8",
+      "bytes": 6805
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-123470bc-f2bd-4c61-acac-1448f2bfe316.png?w=61": {
+      "file": "assets/b5d045f26e615332309c4f9432da16624da4a5617cff201dcf52eb656835ab4d.png",
+      "type": "image/webp",
+      "bytes": 2404
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-5a33ae2f-d3b4-43a8-b485-7e8dec94e4b7.gif": {
+      "file": "assets/bd59a0bf872b99185c259970dba3c3d69bb4baaf8c44bc72fd997a82f5ea153b.gif",
+      "type": "image/gif",
+      "bytes": 6334
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-1c581dc9-b657-4bbc-b3c2-e445519b8227.png?w=64": {
+      "file": "assets/583f54d86a8188b3017829c9a95c3cb0a383aa87af488293a74d3c0f3297fac0.png",
+      "type": "image/webp",
+      "bytes": 1974
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-f82ee668-c56e-4ba7-8ca2-6fe020e0cfa3.gif": {
+      "file": "assets/add3b43eece4d2ed87d63b19d9e53f24d206683b3d1c585444d50d72d92bc8ae.gif",
+      "type": "image/gif",
+      "bytes": 1273988
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-23d45021-d646-462c-a6d1-311e8995b5ef.gif": {
+      "file": "assets/d922fc1996582399ce6711e7e8a8cc110081f2d22e6f2f8dfd6ad79778b85c12.gif",
+      "type": "image/gif",
+      "bytes": 1324639
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-b46a5fb6-36f2-4bd1-9d1c-5cb38fd551fe.png?e=webp&nll=true": {
+      "file": "assets/d49888f330e97c3b3a798124392e999d032db878baab5a99e448cd6b23599920.png",
+      "type": "image/webp",
+      "bytes": 220700
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-60eceae8-1975-45d7-aabc-35a45a8aec01.png?w=855&e=webp&nll=true&cX=0&cY=1&cW=1300&cH=1732": {
+      "file": "assets/f7a0395feaf13cd5cab15e5666a3cdb516ee817f87a4aa27d188e6e5ec5fcac1.png",
+      "type": "image/webp",
+      "bytes": 254906
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-2390c45d-c269-40a1-a014-a6c236704c08.png?w=942&e=webp&nll=true&cX=0&cY=55&cW=1467&cH=2487": {
+      "file": "assets/60216689c6c9e31cb8c3d6beef68b0b7a9cd986da2916b8520ab300541561af7.png",
+      "type": "image/webp",
+      "bytes": 175984
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-30ddcc03-b857-421f-9fae-e01494a46da7.png?w=1358&e=webp&nll=true&cX=21&cY=0&cW=1935&cH=2608": {
+      "file": "assets/ba67efbecda182b2d7213a6662e75777b0764603092c5e61c01ca7a42356bc79.png",
+      "type": "image/webp",
+      "bytes": 485796
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-7b92fd30-0d35-420a-80e5-1ff9a7cb72f9.png?w=60": {
+      "file": "assets/c77ebe5f4d54bd9e962263d929bfab5fcd916ab4757e117590da6d5a309fb1bc.png",
+      "type": "image/webp",
+      "bytes": 2452
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-ac86af92-8f8b-480f-b607-b99ae2baed03.gif": {
+      "file": "assets/b2a4c1e4d4785f302c5756b725b095a32bae54c30970da763951d4d1d96bc715.gif",
+      "type": "image/gif",
+      "bytes": 13523
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-b0257e1a-54af-48c9-8b51-f4fa1183a731.gif": {
+      "file": "assets/0f51537358199c3c5805aa17f7c31397ae353bb1093c79e1039a1dff37264ed6.gif",
+      "type": "image/gif",
+      "bytes": 8713
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-cc6f258a-e505-41fd-acce-080c4c30b6d4.gif": {
+      "file": "assets/9c25a381545eccc9bf982dd1deb556d07873f4524a2f7ef5d2517fc13b9dd450.gif",
+      "type": "image/gif",
+      "bytes": 58181
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-16195bce-66c0-4b93-8866-d095d5245a93.gif": {
+      "file": "assets/67e24d71309cdf0521746e4fab27a90c80abd2471f7763130df871c68dbbbe59.gif",
+      "type": "image/gif",
+      "bytes": 208786
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-73424618-b411-4f28-b1bc-217954ae8ec1.gif": {
+      "file": "assets/78dab386c5bc11e29066ce7e2e397b1e05205ec5f78ebd3c8f6768ff79fd7555.gif",
+      "type": "image/gif",
+      "bytes": 624968
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-7b388164-d471-44a6-ab90-76a4cf25eaf8.png?e=webp&nll=true": {
+      "file": "assets/a272f76c3b16d0e63304c39116aefa55123b3b53cf26fbc0c92e8f97b9789ca9.png",
+      "type": "image/webp",
+      "bytes": 212536
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-50b9f628-e0af-4a46-8053-3fa0361c18ff.png?w=1142&e=webp&nll=true&cX=0&cY=20&cW=1868&cH=2420": {
+      "file": "assets/2048b238bad6f9288558aacf90172b01f9780a0f4450803e00f663d9d18e9c75.png",
+      "type": "image/webp",
+      "bytes": 198958
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-6652da0b-f64d-4b64-af58-8a8658b2ef7a.png?w=759&e=webp&nll=true": {
+      "file": "assets/d8a737adb367945d10387169e27bd98cc7eb75d9ef6745779c8072aa5a9863d4.png",
+      "type": "image/webp",
+      "bytes": 481910
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-a90a0f4c-d89c-4ae8-8f38-3522c570d04c.png?w=1297&e=webp&nll=true&cX=0&cY=134&cW=2345&cH=2467": {
+      "file": "assets/0819bd1bb6cc8eca15099754a78aaa485d3af2fe6ba265c69039177ddb6977bc.png",
+      "type": "image/webp",
+      "bytes": 200370
+    },
+    "https://readymag.website/u278345207/5364061/3/": {
+      "file": "assets/bb187c885b9a54cc83d42feabcf621f644a502a1a8fda1a1ca2416d21be684d4",
+      "type": "text/html; charset=utf-8",
+      "bytes": 88508
+    },
+    "https://my.readymag.com/get_user_cookies.1796932930118": {
+      "file": "assets/c9c9a1af7bf45792dea5593db2edea022d3a5a4fa8c1301200e1643e6b44c2bf",
+      "type": "text/html; charset=utf-8",
+      "bytes": 6805
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-81bcf069-2687-4a1f-b46c-9b4c7edc8ca0.png?w=63": {
+      "file": "assets/5560c7c863158d7bc05497dcdf58a09c938ba6be2e3d4df1d3e0885c7d66439c.png",
+      "type": "image/webp",
+      "bytes": 2544
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-3bf4dbe0-af7a-4588-98f9-942360782e51.png?e=webp&nll=true": {
+      "file": "assets/b25f32fcb10ddb14f0476373910ebf6563337afe1c3d2557b7710af6cf969f81.png",
+      "type": "image/webp",
+      "bytes": 2978
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-7e37a0d3-e276-49cd-bd4c-bdd0eadbe297.png?w=60": {
+      "file": "assets/87a3bbf559f144eead717ba352f15203ec14bcdd1257d16447b1f88d05805969.png",
+      "type": "image/webp",
+      "bytes": 2546
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-cefb0138-3e34-4c4c-8c0a-ae50a308f979.png?w=40&q=50&e=webp&nll=true": {
+      "file": "assets/7313e9e385f07cc1aa5c067a7d61910ef52e1ddf82a1a57477344f6b1bad9ac7.png",
+      "type": "image/webp",
+      "bytes": 2202
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-dcbf1781-4f12-4128-9a79-3c8b1c2e3612.gif": {
+      "file": "assets/1c6e9c0aae9cfad839b1be500bc8f89b6920240f0f254ba11eaa053507f55374.gif",
+      "type": "image/gif",
+      "bytes": 12092
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-e2e34d06-f7a1-4cb3-99f1-cb5d33cd1db9.gif": {
+      "file": "assets/c42973aa62a59a753989ca7d35616f079244cf3c41057f95e565b35057fa4478.gif",
+      "type": "image/gif",
+      "bytes": 30029
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-7811c177-8c60-4b95-879e-d8825a57b632.gif": {
+      "file": "assets/8b382169b0218e7936509a5e31a86c2a3beaa623aacca6437db77d3cbac588a4.gif",
+      "type": "image/gif",
+      "bytes": 188757
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-cdc93cfe-3251-4de9-acbd-10d7fcaf4640.gif": {
+      "file": "assets/746097f33bb704154b9933ddfed2b0db37a2033ab4006fcd5932daabac0f650a.gif",
+      "type": "image/gif",
+      "bytes": 179541
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-0c7d6353-8061-46b8-94f5-63fc0b0fc7f0.gif": {
+      "file": "assets/c628e0d5f2e15e11d23902bb32f6f5e458fb76a1d4ce47b7d28197727371b11f.gif",
+      "type": "image/gif",
+      "bytes": 429553
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-0358e4ee-9e03-4175-906a-a993ce39730d.png?w=818&e=webp&nll=true&cX=0&cY=343&cW=2736&cH=2050": {
+      "file": "assets/742ed3d12c4dc944aba758cb6662f7baedf2bb2da1dc8c8098dea95373f53098.png",
+      "type": "image/webp",
+      "bytes": 123802
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-c7399891-e16e-468b-b2a4-d6d0b1eb08a0.png?w=591&e=webp&nll=true&cX=0&cY=0&cW=1605&cH=2247": {
+      "file": "assets/a82bba6119af5b3622b7747f5910fc1ed949f3bd49e2db7abf74f0dae5f038a7.png",
+      "type": "image/webp",
+      "bytes": 181434
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-cefb0138-3e34-4c4c-8c0a-ae50a308f979.png?e=webp&nll=true": {
+      "file": "assets/6468305c270e12e035bc1ec90cb7a0e6fd753460f671807dd2bd1aca178477dd.png",
+      "type": "image/webp",
+      "bytes": 164848
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-09467cf9-ff50-4495-815b-78e127aa52ce.png?w=1013&e=webp&nll=true": {
+      "file": "assets/872bbe1f5cc178e7b1bcb7eb3422edbfdd901787906e7f7af3a58f97261ee642.png",
+      "type": "image/webp",
+      "bytes": 304732
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-dd1ed236-9fad-496d-9307-4a09a72fbfa4.png?w=824&e=webp&nll=true&cX=1&cY=0&cW=2066&cH=2454": {
+      "file": "assets/90e90b82faea6d5a8668b3ff78eb6287f3069edcbdccb3631f1669953e00150d.png",
+      "type": "image/webp",
+      "bytes": 618324
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-42cb57a1-a948-4e1d-8044-c07b07dfd1a8.png?w=1086&e=webp&nll=true&cX=1&cY=0&cW=1952&cH=2736": {
+      "file": "assets/f2c9d09a357144ef87f7780083f10be74f2d27ba5a0eab98af4c6fcecacf48c7.png",
+      "type": "image/webp",
+      "bytes": 436774
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-93162038-a76a-44f2-8452-b1d4139b6c23.gif": {
+      "file": "assets/1136bc87de6718122cdbfeecb6e57e09231e59f2077f1295e82256fa12dd54fa.gif",
+      "type": "image/gif",
+      "bytes": 5996
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-f3a4f3a4-5553-4bc6-9bcc-1ab7f1ff2948.png?w=61": {
+      "file": "assets/b5d045f26e615332309c4f9432da16624da4a5617cff201dcf52eb656835ab4d.png",
+      "type": "image/webp",
+      "bytes": 2404
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-a6e09b93-893d-49ae-b332-fda0a66411a4.gif": {
+      "file": "assets/a906c29f737bb5b012a991e6fd7cec10bcf83443e10145b318303d24bd3aa0d8.gif",
+      "type": "image/gif",
+      "bytes": 4876
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-444926af-e992-467d-aa8f-21c7f9d2fab8.gif": {
+      "file": "assets/852c470cdc72c35a949aca68aa82769d455191a1c53017d869065d4c39b3b024.gif",
+      "type": "image/gif",
+      "bytes": 21498
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-c8326161-4307-40b1-9e92-945275b507f2.gif": {
+      "file": "assets/517837db063159529cd86677d1f0e385ed30e184132747c8ddf224f75aa1910d.gif",
+      "type": "image/gif",
+      "bytes": 21470
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-c2cd513e-2837-4c13-99e0-d4c767e64c41.gif": {
+      "file": "assets/1c6e9c0aae9cfad839b1be500bc8f89b6920240f0f254ba11eaa053507f55374.gif",
+      "type": "image/gif",
+      "bytes": 12092
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-e3f7e12d-1f69-46f1-9b06-30a4299e929d.gif": {
+      "file": "assets/ded4ba18ac05ef4d0a733224c5c9e3ce2cf9ff1e3f6a763664b8c03821c2a8d1.gif",
+      "type": "image/gif",
+      "bytes": 275695
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-937b92a7-79b5-4b25-8e2f-dac9696c11f0.gif": {
+      "file": "assets/8b382169b0218e7936509a5e31a86c2a3beaa623aacca6437db77d3cbac588a4.gif",
+      "type": "image/gif",
+      "bytes": 188757
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-7ffa38e6-ea04-4485-9a59-d0ff0eec9bde.gif": {
+      "file": "assets/48b710be0892b507f8d24b4c88fa513caf70a0c04f80bd9da39fd841eb740c8f.gif",
+      "type": "image/gif",
+      "bytes": 186904
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-829b31be-120e-41d9-a6b9-da15766104c3.gif": {
+      "file": "assets/d3d0ab1d48a5d0669aa5982bf4ebe8fcd5f02624d8b013ce5f39e109ee29959b.gif",
+      "type": "image/gif",
+      "bytes": 5444790
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-92f9790f-ff86-439e-8c43-05401285038a.png?w=705&e=webp&nll=true": {
+      "file": "assets/2e9cebb5459f7e89384d3cb6e7c207e4c2b7f52878f6086904349f1ba2512bde.png",
+      "type": "image/webp",
+      "bytes": 176438
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-18f66f17-173f-4483-9fea-b4775851f807.png?w=753&e=webp&nll=true": {
+      "file": "assets/689a8afa8f635af8d546f8439efa7f95fed97806be1c08d14c376dca9f784b89.png",
+      "type": "image/webp",
+      "bytes": 206246
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-6a954441-e586-46aa-9c9c-a86fcc4795f1.png?w=1013&e=webp&nll=true": {
+      "file": "assets/2b66cb99a589ea1001376512f2d2f7e4b037bd142350578414471d04277e01e4.png",
+      "type": "image/webp",
+      "bytes": 188410
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-55a2871a-2611-4949-90ee-864aaf85499d.gif": {
+      "file": "assets/855e7badbd16ff42931417556713b49d8ee3d9d5e13e8974c860390308cad8c0.gif",
+      "type": "image/gif",
+      "bytes": 138233
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-5c3a02ac-62fa-431a-9a74-fb31a90ee2f0.gif": {
+      "file": "assets/9d28040f1bc8b88e4f34656988f5ee9006ecf7d3d03ee9b3078dc013ee281280.gif",
+      "type": "image/gif",
+      "bytes": 91927
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-93037bff-cd2f-4910-b9ba-bc342726a46a.gif": {
+      "file": "assets/01125a757fc33247573862f62d55becb061610e4914577871860bbe197365c79.gif",
+      "type": "image/gif",
+      "bytes": 33299
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-e5e01fce-48dc-40fc-b104-a07967f87829.gif": {
+      "file": "assets/6cc4a8430e8aaa5ad0d26cae826371651e2d20b1193d9c61313681e94130a059.gif",
+      "type": "image/gif",
+      "bytes": 12844
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-3562aee2-9363-48fc-8c40-485c5188eabe.gif": {
+      "file": "assets/bfee3ba27db57e79e9c789180e14f68c087342990b664ee7902cdd021c3cccd9.gif",
+      "type": "image/gif",
+      "bytes": 10983
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-032b06ed-c310-48e7-b196-e8133634c647.gif": {
+      "file": "assets/8a5bd3196d2292598e09e5a3f6d2b6562496c52b257076e14b57ca796e271be0.gif",
+      "type": "image/gif",
+      "bytes": 146031
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-792242a8-fa3c-4e62-b1e9-b87d78b03f15.gif": {
+      "file": "assets/4b30e3cd5ba95d9da3381d4510294dc000d0b7ce6b546ce3cf84fb492a520213.gif",
+      "type": "image/gif",
+      "bytes": 604132
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-7d83c016-3898-4265-b040-efd1f7b1226c.gif": {
+      "file": "assets/c7056d0d1685d82811fae489583be034b2e870eba09ffc9101cd0f4ec3bce55f.gif",
+      "type": "image/gif",
+      "bytes": 182277
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-05eea26c-d1ac-4113-8797-6027890f53f2.gif": {
+      "file": "assets/c271f61a8881308bdc9f9dfb0759c5e3afe1630060c215e6caa537ecb96655ed.gif",
+      "type": "image/gif",
+      "bytes": 427133
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-beed917d-f43b-49f7-9dab-84e1cde2c306.png?e=webp&nll=true": {
+      "file": "assets/a5e848576220e2461e9fcae81bdaf3de21846e3681128ed49ab443ae9ec1107f.png",
+      "type": "image/webp",
+      "bytes": 191598
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-a6c0fd39-9910-46fb-873e-7339f0d41a56.gif": {
+      "file": "assets/cc453765c4e3de31edb6c9e75cd7896a497bfea5dd6cf6db092402df1f701481.gif",
+      "type": "image/gif",
+      "bytes": 2055204
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-77e3ff9d-1005-493d-bfd6-b382832d95b8.png?w=681&e=webp&nll=true": {
+      "file": "assets/97452ccc76cf08dbbea99db350a5912819fd0b725acce1cbbe2609a07c023e36.png",
+      "type": "image/webp",
+      "bytes": 158900
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-4cd05c1f-e5d7-48e2-9d4c-e120b0fc543f.png?w=849&e=webp&nll=true": {
+      "file": "assets/0f3754e1546d1d8a20f055ccf6d01f273a64f1596a1e4c5cd796936f7107ff8a.png",
+      "type": "image/webp",
+      "bytes": 299560
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-78b04fa0-1067-49a8-80b6-096a8e12d5e9.png?w=886&e=webp&nll=true": {
+      "file": "assets/c6cf6a4858a2a11bbe553c32e44934d8ed3fa03a863643bc170e2605f6d5bd61.png",
+      "type": "image/webp",
+      "bytes": 250976
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-b8455fe1-4498-4e1f-b0ca-f0f25832436a.gif": {
+      "file": "assets/2b54d893dde6e9e83b7a1b5dff6d67fc205592e24b01efdd4cd338046ffe5314.gif",
+      "type": "image/gif",
+      "bytes": 52920
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-190c876f-45f0-439d-90b0-2b011ac5e0cf.gif": {
+      "file": "assets/3159b8429aa0a00656d7cb1f84549f5aed57dd22cf13ad87e3ed59869ebba7e6.gif",
+      "type": "image/gif",
+      "bytes": 23203
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-ec54e049-95c5-4682-9e15-b0705175ae4e.gif": {
+      "file": "assets/f7dc8e3775df3deed711d893482575b1768727195d2637764647d562b1141403.gif",
+      "type": "image/gif",
+      "bytes": 4537
+    },
+    "https://readymag.website/u278345207/5364061/4/": {
+      "file": "assets/f902ac9ccdbb04e08397a85d2ff1222d715d7221c3f7593166c37f886646b52f",
+      "type": "text/html; charset=utf-8",
+      "bytes": 88508
+    },
+    "https://my.readymag.com/get_user_cookies.1796932936718": {
+      "file": "assets/c9c9a1af7bf45792dea5593db2edea022d3a5a4fa8c1301200e1643e6b44c2bf",
+      "type": "text/html; charset=utf-8",
+      "bytes": 6805
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-61607d46-1702-4783-99fd-0e63b222860f.png?w=60": {
+      "file": "assets/751d2036474d931fe2d3f494cc4f205ee92cc2d6296315a368682aea2f4e0fd2.png",
+      "type": "image/webp",
+      "bytes": 2060
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-afa91353-7447-4aac-b981-917551c64f8f.png?w=61": {
+      "file": "assets/b5d045f26e615332309c4f9432da16624da4a5617cff201dcf52eb656835ab4d.png",
+      "type": "image/webp",
+      "bytes": 2404
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-fdf526a0-71be-476e-84e9-1bde8825f97f.png?w=60": {
+      "file": "assets/e4b6db4ce5115788a719490633e446d836f96ec92f0631caada9390470e645b0.png",
+      "type": "image/webp",
+      "bytes": 1934
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-df87d17f-f57e-49eb-acd2-a6cdc3b4e252.gif": {
+      "file": "assets/25318465700fec7a7f331bd443f47d2cc8ec4ebea62609263f93ea9261404584.gif",
+      "type": "image/gif",
+      "bytes": 1725480
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-71d0d367-ccc5-48a0-be7c-de18ed4c60f9.png?w=551&e=webp&nll=true&cX=0&cY=86&cW=1604&cH=1457": {
+      "file": "assets/d2d9cb9236f95e101ebc4b1f70c3527a83f85ab6ebd6eb091b30082f446f7203.png",
+      "type": "image/webp",
+      "bytes": 133204
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-e18853bc-f2e6-4889-9599-89cf6f8fc125.png?w=897&e=webp&nll=true&cX=0&cY=2&cW=2736&cH=2732": {
+      "file": "assets/5a18a682212b01618739ba2e59a7a46ab0d4c11bd334cd11b35f7f829adf86ce.png",
+      "type": "image/webp",
+      "bytes": 115350
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-ee299907-0b67-40dc-b8b2-9ae1748e21fa.png?w=1285&e=webp&nll=true&cX=0&cY=0&cW=1400&cH=1363": {
+      "file": "assets/3233dbd4a518dc65c630bb47f03f852e9f818c377cc4e3b6dad3108f5db666c2.png",
+      "type": "image/webp",
+      "bytes": 370142
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-248fcfb6-3f16-4b29-b1d8-3c50e14cf0b2.png?w=855&e=webp&nll=true": {
+      "file": "assets/c51469ae4fdd2a53aabba343f6d34ca8b1101d87220d803acad823682cca38ce.png",
+      "type": "image/webp",
+      "bytes": 190332
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-46e7f2f2-0419-432a-ae6b-558eab2175d2.png?w=1013&e=webp&nll=true": {
+      "file": "assets/394895a5375a98bc2147a5fd3a772be840db3bc5cc8caff29416ee2ec0392bc4.png",
+      "type": "image/webp",
+      "bytes": 238110
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-77e5e185-8be9-432b-ad61-c8725291b603.png?w=60": {
+      "file": "assets/e4b6db4ce5115788a719490633e446d836f96ec92f0631caada9390470e645b0.png",
+      "type": "image/webp",
+      "bytes": 1934
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-fb160450-22b1-4cfc-881c-59eda1685c70.png?e=webp&nll=true": {
+      "file": "assets/69721c0614087f827c586b8353717a5f02f34493f016b8ecfb226a2e9902340b.png",
+      "type": "image/webp",
+      "bytes": 11762
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-890f77e7-8d5b-4842-82a4-2574cf4074ba.png?w=357&e=webp&nll=true&cX=2&cY=0&cW=1251&cH=2020": {
+      "file": "assets/c9dfb3b3658c07b03444ea91efcba6e5aa6759e81edf2e44d5f6d339338e0fea.png",
+      "type": "image/webp",
+      "bytes": 78258
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-b5dfe78f-6bd4-4aba-b6f4-a67ba53284d0.png?w=565&e=webp&nll=true&cX=1&cY=0&cW=1432&cH=1460": {
+      "file": "assets/0d26060d35d98d0ccaf3bc5f0b47657a7d2b5d7d82c648416f473ecabee6d4bf.png",
+      "type": "image/webp",
+      "bytes": 65054
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-13dbb69c-93e7-454d-aa1c-c20ebe620420.png?w=346&e=webp&nll=true&cX=0&cY=2&cW=1267&cH=2544": {
+      "file": "assets/985fbbe71f43e554eadff6901b3c24c77d29c6090a5029e1b71e583fb9d53325.png",
+      "type": "image/webp",
+      "bytes": 30662
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-6579c9cc-4dd5-4337-aaea-bfd4ee7d3db3.png?w=492&e=webp&nll=true&cX=1&cY=0&cW=1290&cH=1253": {
+      "file": "assets/efa1a04f40b7f1c10be35fc6c92297c620d3e950d94b4bd9e8598d1b7e2d087f.png",
+      "type": "image/webp",
+      "bytes": 66048
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-c0d0b76f-b6c9-4298-a1c5-658dd68b2f15.png?w=591&e=webp&nll=true&cX=5&cY=0&cW=1489&cH=1914": {
+      "file": "assets/5f6fff2429945bc746575eed74f7d1c0bace25319520729db8d702cee49e2e1e.png",
+      "type": "image/webp",
+      "bytes": 94910
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-ff1d6ac7-0fc5-4476-bbce-45457d2b3803.png?w=430&e=webp&nll=true&cX=3&cY=0&cW=1494&cH=2139": {
+      "file": "assets/b94d5923ae4e3477ea4e5161319e69e3ed484b415cef5f6b251e4553067a0c57.png",
+      "type": "image/webp",
+      "bytes": 79308
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-7f604a2e-7da7-418e-83f9-b1ea80e5e17e.png?w=624&e=webp&nll=true&cX=0&cY=8&cW=1955&cH=2492": {
+      "file": "assets/a866f314f1950c720144048885c858631fa3f1fc387ec8cd8b101d63b205f1bf.png",
+      "type": "image/webp",
+      "bytes": 95088
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-93ec1857-3234-407e-b98e-047a578e2288.png?w=616&e=webp&nll=true": {
+      "file": "assets/ad886f67eaeafe96fdd9577b666f8526ad2b7856c04cf511f2ab0763ae43b7a6.png",
+      "type": "image/webp",
+      "bytes": 56154
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/image-16cfacfa-373c-457c-b805-25b1b79fded9.png?w=63": {
+      "file": "assets/5560c7c863158d7bc05497dcdf58a09c938ba6be2e3d4df1d3e0885c7d66439c.png",
+      "type": "image/webp",
+      "bytes": 2544
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-d2662739-c3c3-4255-9d9c-48f077b7e04d.gif": {
+      "file": "assets/6bed2976671618e85dfe0e55d3333d19f678279f42ca92167571147046a6bf6c.gif",
+      "type": "image/gif",
+      "bytes": 132431
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-5a4ea08f-27a3-425f-b2dc-763b2cad5442.gif": {
+      "file": "assets/795fa76ce559e3a78771eaa4fbb65c988b02c49eff86675a67dc00233d22ad55.gif",
+      "type": "image/gif",
+      "bytes": 96965
+    },
+    "https://c-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/Image-28b94c15-b126-466c-be0e-7301dbccc377.gif": {
+      "file": "assets/e12f6af84bf6f672d0da32717f554c8d8b6a2ce1b9a405060c9794dfef95c035.gif",
+      "type": "image/gif",
+      "bytes": 107095
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-1c9070a2-6b86-489b-baa1-2b8153d7eb87.png?e=webp&nll=true": {
+      "file": "assets/8da00b01375aa8e736fc5d2f0be0d08c4aaa2c76da975c7a4c8a542c6035b335.png",
+      "type": "image/webp",
+      "bytes": 167130
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-d5a876ca-6667-445c-8cb9-203ce2c6284f.png?w=779&e=webp&nll=true&cX=0&cY=102&cW=1265&cH=1228": {
+      "file": "assets/800da4a893b7d35b04c7c859859ba66d5b08641cea990fb32f5ace3dcb3aae3b.png",
+      "type": "image/webp",
+      "bytes": 148684
+    },
+    "https://i-p.rmcdn.net/67d460a0e91988efb5c591b8/5364061/image-9660ccc4-6ae4-474e-96fc-319102f34e43.png?w=541&e=webp&nll=true": {
+      "file": "assets/90ab7857303a208980ea2d7b09510308ec4003abc7811771d63080d86f8d4335.png",
+      "type": "image/webp",
+      "bytes": 230176
+    }
+  }
+}

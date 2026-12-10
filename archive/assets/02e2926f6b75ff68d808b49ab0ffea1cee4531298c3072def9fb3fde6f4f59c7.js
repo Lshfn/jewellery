@@ -1,0 +1,1 @@
+import{a,b}from"https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-BAXORNF7.js";import"https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-XI7RDBA2.js";import"https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-MMHIOJDB.js";import"https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-I5KVPRL3.js";import"https://st-p.rmcdn1.net/bb4fe4b6/dist/c/c-5T22JJLI.js";b();export{a as getWebVitals};
