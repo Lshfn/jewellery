@@ -1,0 +1,97 @@
+name: Capture Jewellery website
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/capture.yml'
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install capture tools
+        run: |
+          npm install --no-save --no-package-lock playwright single-file-cli
+          npx playwright install --with-deps chromium
+      - name: Capture public site
+        shell: bash
+        run: |
+          mkdir -p archive
+          cat > capture.cjs <<'JS'
+          const {chromium}=require('playwright');
+          const fs=require('node:fs/promises');
+          const crypto=require('node:crypto');
+          const root='https://readymag.website/u278345207/5364061/';
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            const ctx=await browser.newContext({viewport:{width:1440,height:1000}});
+            const queue=[root], seen=new Set(), manifest=[], assets=new Map(), pending=[];
+            await fs.mkdir('archive/assets',{recursive:true});
+            const page=await ctx.newPage();
+            page.on('response',r=>{
+              if(r.request().method()!=='GET'||r.status()!==200||!['document','stylesheet','script','image','font','media'].includes(r.request().resourceType()))return;
+              pending.push((async()=>{
+                try {
+                  const u=new URL(r.url());
+                  if(u.protocol!=='https:'||u.username||u.password)return;
+                  const body=await r.body();
+                  if(!body.length||body.length>90*1024*1024)return;
+                  const hash=crypto.createHash('sha256').update(body).digest('hex');
+                  const ext=(u.pathname.match(/\.[a-zA-Z0-9]{1,8}$/)||[''])[0];
+                  const file='assets/'+hash+ext;
+                  if(!assets.has(u.href)){
+                    await fs.writeFile('archive/'+file,body);
+                    assets.set(u.href,{file,type:r.headers()['content-type']||'',bytes:body.length});
+                  }
+                }catch{}
+              })());
+            });
+            while(queue.length&&seen.size<20){
+              const url=queue.shift();
+              if(seen.has(url))continue;
+              seen.add(url);
+              const name='page-'+String(seen.size).padStart(2,'0');
+              try{
+                const res=await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
+                if(!res||!res.ok())throw Error('HTTP '+res?.status());
+                await page.waitForTimeout(4000);
+                await page.evaluate(async()=>{
+                  for(let i=0;i<Math.min(30,Math.ceil(document.documentElement.scrollHeight/700));i++){
+                    window.scrollTo(0,i*700);await new Promise(r=>setTimeout(r,150));
+                  }
+                  window.scrollTo(0,0);
+                });
+                await page.waitForTimeout(1500);
+                const cdp=await ctx.newCDPSession(page);
+                const {data}=await cdp.send('Page.captureSnapshot',{format:'mhtml'});
+                await fs.writeFile('archive/'+name+'.mhtml',data);
+                await fs.writeFile('archive/'+name+'.rendered.html',await page.content());
+                await page.screenshot({path:'archive/'+name+'.png',fullPage:true,timeout:30000}).catch(()=>{});
+                const links=await page.locator('a[href]').evaluateAll(a=>a.map(x=>x.href));
+                for(const href of links){const u=new URL(href);u.hash='';u.search='';if(u.href.startsWith(root)&&!seen.has(u.href)&&!queue.includes(u.href))queue.push(u.href);}
+                manifest.push({url,name,title:await page.title(),status:'captured'});
+              }catch(e){manifest.push({url,name,status:'error',error:String(e)});}
+            }
+            await Promise.allSettled(pending);
+            await fs.writeFile('archive/manifest.json',JSON.stringify({root,capturedAt:new Date().toISOString(),pages:manifest,assets:Object.fromEntries(assets)},null,2));
+            await browser.close();
+            if(!manifest.some(p=>p.status==='captured'))throw Error('No pages captured');
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node capture.cjs
+          CHROME=$(node -e "console.log(require('playwright').chromium.executablePath())")
+          timeout 120 npx single-file 'https://readymag.website/u278345207/5364061/' archive/index.html --browser-executable-path="$CHROME" || true
+          find archive -type f -size +95M -print -delete
+      - name: Commit captured files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add archive
+          git diff --cached --quiet || git commit -m "Archive published Jewellery website"
+          git push
